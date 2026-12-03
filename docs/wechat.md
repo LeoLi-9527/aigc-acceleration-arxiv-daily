@@ -4,7 +4,7 @@
 [![Issues][issues-shield]][issues-url]
 
 # AIGC Acceleration for Video Generation
-> Updated on 2026.12.01
+> Updated on 2026.12.03
 Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, `Video Editing`, `Diffusion Models`, `Real-time Generation`, `Video Diffusion`, `Video Synthesis`, `Latent Diffusion`, `Video Generation Acceleration`
 
 > If you have any other keywords, please feel free to let us know :) 
@@ -38,6 +38,7 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 - 2026-05-20, **World-R1: Reinforcing 3D Constraints for Text-to-Video Generation**, Weijie Wang et.al., Paper: [http://arxiv.org/abs/2604.24764](http://arxiv.org/abs/2604.24764)
 - 2026-03-17, **World Reconstruction From Inconsistent Views**, Lukas Höllein et.al., Paper: [http://arxiv.org/abs/2603.16736](http://arxiv.org/abs/2603.16736)
 - 2026-07-14, **World Narrative Model for Highly Controllable Video Generation: A Paradigm Shift from Pixel Sampling to Physical World Orchestration**, Ye Chen et.al., Paper: [http://arxiv.org/abs/2606.31946](http://arxiv.org/abs/2606.31946)
+- 2026-11-30, **Will It Render? Learned Attention Steering for Object Presence in Text-to-Video**, Ben Fishman et.al., Paper: [http://arxiv.org/abs/2611.40949](http://arxiv.org/abs/2611.40949)
 - 2026-03-24, **WildWorld: A Large-Scale Dataset for Dynamic World Modeling with Actions and Explicit State toward Generative ARPG**, Zhen Li et.al., Paper: [http://arxiv.org/abs/2603.23497](http://arxiv.org/abs/2603.23497)
 - 2026-09-20, **Why Do Video Diffusion Models Violate Physics? Unveiling the Flaws in Attention Mechanisms**, Yueyan Li et.al., Paper: [http://arxiv.org/abs/2609.23658](http://arxiv.org/abs/2609.23658)
 - 2026-10-15, **Where, How, and When: Query-Guided Grounding for Video Understanding**, Yogesh Kumar et.al., Paper: [http://arxiv.org/abs/2610.21422](http://arxiv.org/abs/2610.21422)
@@ -65,13 +66,14 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 - 2026-08-08, **VideoCoCo: Code-as-CoT for Physically-Consistent Video Generation via an Agentic Dual-Engine System**, Haodong Li et.al., Paper: [http://arxiv.org/abs/2607.27380](http://arxiv.org/abs/2607.27380)
 - 2026-04-22, **Video-Robin: Autoregressive Diffusion Planning for Intent-Grounded Video-to-Music Generation**, Vaibhavi Lokegaonkar et.al., Paper: [http://arxiv.org/abs/2604.17656](http://arxiv.org/abs/2604.17656)
 - 2026-04-06, **Video-MME-v2: Towards the Next Stage in Benchmarks for Comprehensive Video Understanding**, Chaoyou Fu et.al., Paper: [http://arxiv.org/abs/2604.05015](http://arxiv.org/abs/2604.05015)
+- 2026-12-01, **Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond**, Xinye Li et.al., Paper: [http://arxiv.org/abs/2612.02428](http://arxiv.org/abs/2612.02428)
 - 2026-03-31, **Video Models Reason Early: Exploiting Plan Commitment for Maze Solving**, Kaleb Newman et.al., Paper: [http://arxiv.org/abs/2603.30043](http://arxiv.org/abs/2603.30043)
 - 2026-03-30, **Video Generation Models as World Models: Efficient Paradigms, Architectures and Algorithms**, Muyang He et.al., Paper: [http://arxiv.org/abs/2603.28489](http://arxiv.org/abs/2603.28489)
 - 2026-07-10, **Video Generation Models are General-Purpose Vision Learners**, Letian Wang et.al., Paper: [http://arxiv.org/abs/2607.09024](http://arxiv.org/abs/2607.09024)
 - 2026-05-03, **Video Active Perception: Effective Inference-Time Long-Form Video Understanding with Vision-Language Models**, Martin Q. Ma et.al., Paper: [http://arxiv.org/abs/2605.01662](http://arxiv.org/abs/2605.01662)
 - 2026-11-26, **VidRouteBench: A Benchmark for Budgeted Video-Generation Routing**, Dayu Wang et.al., Paper: [http://arxiv.org/abs/2611.28099](http://arxiv.org/abs/2611.28099)
 - 2026-03-16, **ViFeEdit: A Video-Free Tuner of Your Video Diffusion Transformer**, Ruonan Yu et.al., Paper: [http://arxiv.org/abs/2603.15478](http://arxiv.org/abs/2603.15478)
-- 2026-11-27, **ViFCLIP: Video-text Representation Learning with Fine-grained Video-text Alignment**, Hamza Farach et.al., Paper: [http://arxiv.org/abs/2611.37688](http://arxiv.org/abs/2611.37688)
+- 2026-12-02, **ViFCLIP: Video-text Representation Learning with Fine-grained Video-text Alignment**, Hamza Farach et.al., Paper: [http://arxiv.org/abs/2611.37688](http://arxiv.org/abs/2611.37688)
 - 2026-03-24, **ViBe: Ultra-High-Resolution Video Synthesis Born from Pure Images**, Yunfeng Wu et.al., Paper: [http://arxiv.org/abs/2603.23326](http://arxiv.org/abs/2603.23326)
 - 2026-03-18, **Versatile Editing of Video Content, Actions, and Dynamics without Training**, Vladimir Kulikov et.al., Paper: [http://arxiv.org/abs/2603.17989](http://arxiv.org/abs/2603.17989)
 - 2026-06-22, **Vera: A Layered Diffusion Model for Content-Preserving Video Editing**, Hongkai Zheng et.al., Paper: [http://arxiv.org/abs/2606.23610](http://arxiv.org/abs/2606.23610)
@@ -120,6 +122,7 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 - 2026-03-27, **Think over Trajectories: Leveraging Video Generation to Reconstruct GPS Trajectories from Cellular Signaling**, Ruixing Zhang et.al., Paper: [http://arxiv.org/abs/2603.26610](http://arxiv.org/abs/2603.26610)
 - 2026-07-19, **The generator is the tracker: Multi-object tracking by painting persistent identity colours**, Haiyu Yang et.al., Paper: [http://arxiv.org/abs/2607.17120](http://arxiv.org/abs/2607.17120)
 - 2026-03-18, **The Unreasonable Effectiveness of Text Embedding Interpolation for Continuous Image Steering**, Yigit Ekin et.al., Paper: [http://arxiv.org/abs/2603.17998](http://arxiv.org/abs/2603.17998)
+- 2026-12-02, **The Montage Risk: Probing Emergent Semantic Harms in Text-to-Video Generation**, Wenzhe Xu et.al., Paper: [http://arxiv.org/abs/2612.03512](http://arxiv.org/abs/2612.03512)
 - 2026-05-18, **Text-Video Retrieval With Global-Local Contrastive Consistency Learning**, Xiaolun Jing et.al., Paper: [http://arxiv.org/abs/2605.17959](http://arxiv.org/abs/2605.17959)
 - 2026-06-08, **Temporally Consistent and Controllable Video Generation of 2D Cine CMR via Latent Space Motion Modeling**, Yiheng Cao et.al., Paper: [http://arxiv.org/abs/2606.14759](http://arxiv.org/abs/2606.14759)
 - 2026-10-14, **Temporal Specification Guidance for Text-to-Video Generation**, Avishree Khare et.al., Paper: [http://arxiv.org/abs/2610.20822](http://arxiv.org/abs/2610.20822)
@@ -159,6 +162,7 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 - 2026-09-28, **SkillPE: Creativity-Oriented Cinematic Skill Evolution for Text-to-Video Prompt Engineering**, Yanwei Huang et.al., Paper: [http://arxiv.org/abs/2609.34335](http://arxiv.org/abs/2609.34335)
 - 2026-05-27, **Sketch2Motion: Text-driven 2D Sketch to 3D Animation via Diffusion-guided Skeleton Optimization**, Gaurav Rai et.al., Paper: [http://arxiv.org/abs/2605.28394](http://arxiv.org/abs/2605.28394)
 - 2026-10-16, **Sink-Sparse Hybrid Attention for Efficient Inference in T2I/T2V Diffusion Transformers**, Bingxin Xing et.al., Paper: [http://arxiv.org/abs/2610.22975](http://arxiv.org/abs/2610.22975)
+- 2026-12-02, **Simulate, Render, Measure: A Video Generation Agent That Measures Its Own Physics**, Xin Li et.al., Paper: [http://arxiv.org/abs/2612.03471](http://arxiv.org/abs/2612.03471)
 - 2026-03-26, **ShotStream: Streaming Multi-Shot Video Generation for Interactive Storytelling**, Yawen Luo et.al., Paper: [http://arxiv.org/abs/2603.25746](http://arxiv.org/abs/2603.25746)
 - 2026-09-18, **Semantics Delivery Network: Rethinking Web Retrieval Infrastructure for LLM Agents**, Peichun Hua et.al., Paper: [http://arxiv.org/abs/2609.22486](http://arxiv.org/abs/2609.22486)
 - 2026-11-18, **Semantic-aware Contrasting with Explicitly Disentangled Representations for AI-Generated Video Detection**, Jiaquan Yu et.al., Paper: [http://arxiv.org/abs/2611.24038](http://arxiv.org/abs/2611.24038)
@@ -254,6 +258,7 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 - 2026-10-28, **Nemotron 3.5 Super and Lightning: Open, Efficient Mixture-of-Experts Hybrid Mamba-Transformer Models for Agentic AI**,  NVIDIA et.al., Paper: [http://arxiv.org/abs/2610.38095](http://arxiv.org/abs/2610.38095)
 - 2026-09-25, **NavGen: Visual Generative Models as a Scalable Data Engine for Embodied 3D Navigation**, Xijie Huang et.al., Paper: [http://arxiv.org/abs/2609.30770](http://arxiv.org/abs/2609.30770)
 - 2026-04-03, **NavCrafter: Exploring 3D Scenes from a Single Image**, Hongbo Duan et.al., Paper: [http://arxiv.org/abs/2604.02828](http://arxiv.org/abs/2604.02828)
+- 2026-12-02, **Native Autoregressive Few-step Video Diffusion Model**, Haoyu Wu et.al., Paper: [http://arxiv.org/abs/2612.04334](http://arxiv.org/abs/2612.04334)
 - 2026-04-03, **Multi-View Video Diffusion Policy: A 3D Spatio-Temporal-Aware Video Action Model**, Peiyan Li et.al., Paper: [http://arxiv.org/abs/2604.03181](http://arxiv.org/abs/2604.03181)
 - 2026-07-18, **Multi-Dimensional Quality Assessment for AI-Generated Human-Centric Videos: Dataset and Model**, Sijing Wu et.al., Paper: [http://arxiv.org/abs/2607.16742](http://arxiv.org/abs/2607.16742)
 - 2026-07-21, **Moving Alphabet: A Controlled Study of Training Data for Text-to-Video Generation**, Amber Yijia Zheng et.al., Paper: [http://arxiv.org/abs/2607.18789](http://arxiv.org/abs/2607.18789)
@@ -267,6 +272,7 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 - 2026-03-20, **Morphology-Consistent Humanoid Interaction through Robot-Centric Video Synthesis**, Weisheng Xu et.al., Paper: [http://arxiv.org/abs/2603.19709](http://arxiv.org/abs/2603.19709)
 - 2026-03-19, **MonoArt: Progressive Structural Reasoning for Monocular Articulated 3D Reconstruction**, Haitian Li et.al., Paper: [http://arxiv.org/abs/2603.19231](http://arxiv.org/abs/2603.19231)
 - 2026-04-02, **Moiré Video Authentication: A Physical Signature Against AI Video Generation**, Yuan Qing et.al., Paper: [http://arxiv.org/abs/2604.01654](http://arxiv.org/abs/2604.01654)
+- 2026-12-02, **MoBack: End-to-End Video Background Replacement with Versatile Guidance**, Dingbao Shao et.al., Paper: [http://arxiv.org/abs/2612.03507](http://arxiv.org/abs/2612.03507)
 - 2026-07-21, **Mitigating Modality and Language-Style Gaps for Zero-Shot Video Moment Retrieval**, Jihyun Lee et.al., Paper: [http://arxiv.org/abs/2607.19027](http://arxiv.org/abs/2607.19027)
 - 2026-10-19, **Mise-en-Video: Fine-Grained 3D Control for Multi-Shot Video Generation**, Yingshuang Zou et.al., Paper: [http://arxiv.org/abs/2610.26801](http://arxiv.org/abs/2610.26801)
 - 2026-10-12, **MiMaAlign: Hierarchical Micro-Macro Alignment for Physically Plausible Video Generation**, Yansong Liu et.al., Paper: [http://arxiv.org/abs/2610.16482](http://arxiv.org/abs/2610.16482)
@@ -293,6 +299,7 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 - 2026-03-20, **LumosX: Relate Any Identities with Their Attributes for Personalized Video Generation**, Jiazheng Xing et.al., Paper: [http://arxiv.org/abs/2603.20192](http://arxiv.org/abs/2603.20192)
 - 2026-06-17, **LooseControlVideo: Directorial Video Control using Spatial Blocking**, Shariq Farooq Bhat et.al., Paper: [http://arxiv.org/abs/2606.19495](http://arxiv.org/abs/2606.19495)
 - 2026-10-13, **LongForcing: Scaling Temporal Manifold Matching for Long-Horizon World Rollout**, Ziyu Zhu et.al., Paper: [http://arxiv.org/abs/2610.18289](http://arxiv.org/abs/2610.18289)
+- 2026-12-01, **LogicDirector: Enforcing Temporal Composition in Text-to-Video Generation**, Yujiang Pu et.al., Paper: [http://arxiv.org/abs/2612.02684](http://arxiv.org/abs/2612.02684)
 - 2026-03-30, **LogiStory: A Logic-Aware Framework for Multi-Image Story Visualization**, Chutian Meng et.al., Paper: [http://arxiv.org/abs/2603.28082](http://arxiv.org/abs/2603.28082)
 - 2026-07-05, **Lights, Camera, Carbon: Architectural Scaling Laws for Video Generation Energy Consumption**, Nidhal Jegham et.al., Paper: [http://arxiv.org/abs/2607.04553](http://arxiv.org/abs/2607.04553)
 - 2026-03-28, **LightMover: Generative Light Movement with Color and Intensity Controls**, Gengze Zhou et.al., Paper: [http://arxiv.org/abs/2603.27209](http://arxiv.org/abs/2603.27209)
@@ -303,6 +310,7 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 - 2026-10-20, **Latent Bridge: From Video Latents to 3D Geometry via Feature Alignment**, Shuai Zhang et.al., Paper: [http://arxiv.org/abs/2610.28521](http://arxiv.org/abs/2610.28521)
 - 2026-06-06, **Larch: Learned Query Optimization for Semantic Predicates**, Fuheng Zhao et.al., Paper: [http://arxiv.org/abs/2606.07923](http://arxiv.org/abs/2606.07923)
 - 2026-03-28, **LOME: Learning Human-Object Manipulation with Action-Conditioned Egocentric World Model**, Quankai Gao et.al., Paper: [http://arxiv.org/abs/2603.27449](http://arxiv.org/abs/2603.27449)
+- 2026-11-29, **LLM Is a Good Conditioner: End-to-End Sign Language Video Generation with VQ-Diffusion**, Xiao Liu et.al., Paper: [http://arxiv.org/abs/2611.39377](http://arxiv.org/abs/2611.39377)
 - 2026-08-06, **LC-GRPO: Bridging Train-Inference Gap for Flow-Based GRPO with Langevin Correction**, Yingqing Guo et.al., Paper: [http://arxiv.org/abs/2608.05600](http://arxiv.org/abs/2608.05600)
 - 2026-09-24, **LAYERSCOPE: A Layerwise Characterization of Video and Multimodal Learned Representations**, Sandra Arcos-Holzinger et.al., Paper: [http://arxiv.org/abs/2609.28086](http://arxiv.org/abs/2609.28086)
 - 2026-03-25, **Knowledge-Refined Dual Context-Aware Network for Partially Relevant Video Retrieval**, Junkai Yang et.al., Paper: [http://arxiv.org/abs/2603.23902](http://arxiv.org/abs/2603.23902)
@@ -312,6 +320,7 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 - 2026-03-29, **KV Cache Quantization for Self-Forcing Video Generation: A 33-Method Empirical Study**, Suraj Ranganath et.al., Paper: [http://arxiv.org/abs/2603.27469](http://arxiv.org/abs/2603.27469)
 - 2026-05-28, **KGEdit: Ambiguity-Aware Knowledge Graphs for Training-Free Precise Video Generation and Editing**, Mingshu Cai et.al., Paper: [http://arxiv.org/abs/2605.29509](http://arxiv.org/abs/2605.29509)
 - 2026-04-23, **KD-CVG: A Knowledge-Driven Approach for Creative Video Generation**, Linkai Liu et.al., Paper: [http://arxiv.org/abs/2604.21362](http://arxiv.org/abs/2604.21362)
+- 2026-12-02, **Inverse VFX: Recovering Executable Effect Trees from Text and Video**, Dongge Yu et.al., Paper: [http://arxiv.org/abs/2612.03822](http://arxiv.org/abs/2612.03822)
 - 2026-03-24, **InterDyad: Interactive Dyadic Speech-to-Video Generation by Querying Intermediate Visual Guidance**, Dongwei Pan et.al., Paper: [http://arxiv.org/abs/2603.23132](http://arxiv.org/abs/2603.23132)
 - 2026-07-15, **Inference-Time Concept Suppression and Video-Centric Evaluation for Text-to-Video Models**, Wenxuan Chen et.al., Paper: [http://arxiv.org/abs/2607.14194](http://arxiv.org/abs/2607.14194)
 - 2026-03-19, **Improving Joint Audio-Video Generation with Cross-Modal Context Learning**, Bingqi Ma et.al., Paper: [http://arxiv.org/abs/2603.18600](http://arxiv.org/abs/2603.18600)
@@ -404,6 +413,7 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 - 2026-07-23, **Distribution-Alignment Bridge for Uncertainty-Aware Text-to-Video Retrieval**, Kyeongmo Chae et.al., Paper: [http://arxiv.org/abs/2607.20984](http://arxiv.org/abs/2607.20984)
 - 2026-06-25, **Disco-LoRA: Disentangled Composition of Content, Style, and Motion for Multi-concept Video Customization**, Xuancheng Xu et.al., Paper: [http://arxiv.org/abs/2606.26668](http://arxiv.org/abs/2606.26668)
 - 2026-10-24, **Direct Forcing: Single-Stage Training with Representation-Space Supervision for Few-Step Autoregressive Video Generation**, Haojun Xu et.al., Paper: [http://arxiv.org/abs/2610.30861](http://arxiv.org/abs/2610.30861)
+- 2026-12-02, **DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models**, Zhenglin Cheng et.al., Paper: [http://arxiv.org/abs/2612.03900](http://arxiv.org/abs/2612.03900)
 - 2026-03-17, **Diffusion Models for Joint Audio-Video Generation**, Alejandro Paredes La Torre et.al., Paper: [http://arxiv.org/abs/2603.16093](http://arxiv.org/abs/2603.16093)
 - 2026-04-07, **DiffHDR: Re-Exposing LDR Videos with Video Diffusion Models**, Zhengming Yu et.al., Paper: [http://arxiv.org/abs/2604.06161](http://arxiv.org/abs/2604.06161)
 - 2026-08-01, **Diagnosing Under-Development of Irreversible Processes in Video Generation**, Jian Xu et.al., Paper: [http://arxiv.org/abs/2608.00617](http://arxiv.org/abs/2608.00617)
@@ -421,6 +431,7 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 - 2026-06-21, **Customizing Video Portraits via Identity-ActionDecoupling**, Junxiong Lin et.al., Paper: [http://arxiv.org/abs/2606.22347](http://arxiv.org/abs/2606.22347)
 - 2026-08-03, **CultureVidBench: Benchmarking Cultural Understanding in Text-to-Video Generation**, Xianjing Han et.al., Paper: [http://arxiv.org/abs/2608.01942](http://arxiv.org/abs/2608.01942)
 - 2026-09-20, **CrossDistill: Balancing Quality and Diversity via Trajectory-Level Hybrid Few-Step Distillation**, Yuxi Liu et.al., Paper: [http://arxiv.org/abs/2609.14725](http://arxiv.org/abs/2609.14725)
+- 2026-11-29, **Count Once, Carry Through: A Training-Free Framework for Numerically Aligned Text-to-Video Generation**, HaoYuan Ma et.al., Paper: [http://arxiv.org/abs/2611.39442](http://arxiv.org/abs/2611.39442)
 - 2026-10-17, **CorrFlow: Self-Correcting Flow Matching**, Hangwei Zhang et.al., Paper: [http://arxiv.org/abs/2610.24750](http://arxiv.org/abs/2610.24750)
 - 2026-04-02, **Control-DINO: Feature Space Conditioning for Controllable Image-to-Video Diffusion**, Edoardo A. Dominici et.al., Paper: [http://arxiv.org/abs/2604.01761](http://arxiv.org/abs/2604.01761)
 - 2026-10-26, **Context-Aware Generation and Modulation of Expressive Motion Behavior using Multimodal Foundation Models**, Till Hielscher et.al., Paper: [http://arxiv.org/abs/2610.35615](http://arxiv.org/abs/2610.35615)
@@ -497,7 +508,7 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 - 2026-03-19, **6Bit-Diffusion: Inference-Time Mixed-Precision Quantization for Video Diffusion Models**, Rundong Su et.al., Paper: [http://arxiv.org/abs/2603.18742](http://arxiv.org/abs/2603.18742)
 - 2026-03-19, **3DreamBooth: High-Fidelity 3D Subject-Driven Video Generation Model**, Hyun-kyu Ko et.al., Paper: [http://arxiv.org/abs/2603.18524](http://arxiv.org/abs/2603.18524)
 
-<p align=right>(<a href=#updated-on-20261201>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261203>back to top</a>)</p>
 
 ## Image-to-Video
 
@@ -734,6 +745,7 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 - 2026-07-29, **Theatre Chapbooks At Scale: A Statistical Comparative Analysis of Typography**, Diego Belzarena et.al., Paper: [http://arxiv.org/abs/2607.27266](http://arxiv.org/abs/2607.27266)
 - 2026-08-23, **The spatial anatomy of urban wildfire vulnerability: a spatially validated GeoAI framework reveals the roles of building density and vegetation moisture in structure loss during the 2025 Palisades Fire**, Parastoo Farajpoor et.al., Paper: [http://arxiv.org/abs/2608.22293](http://arxiv.org/abs/2608.22293)
 - 2026-09-17, **The segmentation ceiling: why explicit left-ventricular masks do not improve learned ejection-fraction regression**, Farshid Farhadi Khouzani et.al., Paper: [http://arxiv.org/abs/2609.19730](http://arxiv.org/abs/2609.19730)
+- 2026-12-02, **The Value of the CT in the Scores: A Text-Only Baseline and a Multimodal LLM CT Reader on CT-SpatialVQA**, Burak Kilicarslan et.al., Paper: [http://arxiv.org/abs/2612.03972](http://arxiv.org/abs/2612.03972)
 - 2026-03-18, **The Unreasonable Effectiveness of Text Embedding Interpolation for Continuous Image Steering**, Yigit Ekin et.al., Paper: [http://arxiv.org/abs/2603.17998](http://arxiv.org/abs/2603.17998)
 - 2026-03-23, **The Universal Normal Embedding**, Chen Tasker et.al., Paper: [http://arxiv.org/abs/2603.21786](http://arxiv.org/abs/2603.21786)
 - 2026-03-30, **The Surprising Effectiveness of Noise Pretraining for Implicit Neural Representations**, Kushal Vyas et.al., Paper: [http://arxiv.org/abs/2603.29034](http://arxiv.org/abs/2603.29034)
@@ -796,6 +808,7 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 - 2026-11-01, **Synthetic Realities: Evaluating Human Ability to Distinguish AIGenerated Videos from Real Footage**, Danyal Sarfraz et.al., Paper: [http://arxiv.org/abs/2611.01990](http://arxiv.org/abs/2611.01990)
 - 2026-09-18, **Synthetic Fingerprints for Children Under Four: Generation and Biometric Evaluation**, Faheem Ahmad et.al., Paper: [http://arxiv.org/abs/2609.20621](http://arxiv.org/abs/2609.20621)
 - 2026-05-16, **Synthetic Aperture Radar Image Change Detection Based on Global Dynamic Context-Aware Network**, Baogui Huan et.al., Paper: [http://arxiv.org/abs/2605.16764](http://arxiv.org/abs/2605.16764)
+- 2026-12-02, **Synchro: Learning a Unified Video World Model with View-Time Autoregression**, Zun Wang et.al., Paper: [http://arxiv.org/abs/2612.04228](http://arxiv.org/abs/2612.04228)
 - 2026-06-01, **Symmetry-Aware 9D Pose Estimation with Sim(3)-Consistent Feature and Spherical Inception Convolution**, Panfei Cheng et.al., Paper: [http://arxiv.org/abs/2606.02219](http://arxiv.org/abs/2606.02219)
 - 2026-08-02, **Swimm3R: Splatting with Medium-aware SfM for Underwater 3D Reconstruction**, Minseong Kweon et.al., Paper: [http://arxiv.org/abs/2608.00950](http://arxiv.org/abs/2608.00950)
 - 2026-05-07, **SwiftI2V: Efficient High-Resolution Image-to-Video Generation via Conditional Segment-wise Generation**, YaoYang Liu et.al., Paper: [http://arxiv.org/abs/2605.06356](http://arxiv.org/abs/2605.06356)
@@ -869,6 +882,7 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 - 2026-06-04, **Smooth Hard-Thresholding for Singular Values with Stein's Unbiased Risk Estimate**, Guanzhong Yang et.al., Paper: [http://arxiv.org/abs/2606.06632](http://arxiv.org/abs/2606.06632)
 - 2026-11-06, **SmartBloch-Agent: An Agentic Framework for Automated MRI Sequence Design and Optimization**, Jiakai Yang et.al., Paper: [http://arxiv.org/abs/2611.09413](http://arxiv.org/abs/2611.09413)
 - 2026-07-10, **Slide-Level Active Learning Reduces Annotation Burden in H&E images**, Mahsa Vali et.al., Paper: [http://arxiv.org/abs/2607.09831](http://arxiv.org/abs/2607.09831)
+- 2026-12-01, **Skip Now, Correct Later: Hindsight Integration for Step-Skipping Diffusion Caching**, Yazan Masoud et.al., Paper: [http://arxiv.org/abs/2612.02624](http://arxiv.org/abs/2612.02624)
 - 2026-10-08, **Skeleton-Guided Progressive Test-Time Adaptation for Thin Curvilinear Structures**, Boa Jang et.al., Paper: [http://arxiv.org/abs/2610.11104](http://arxiv.org/abs/2610.11104)
 - 2026-08-11, **SinoDiff: Physics-Consistent Self-Supervised Diffusion for Unified Low-Dose to Standard-Dose PET Sinogram Recovery**, Ghulam Nabi Ahmad Hassan Yar et.al., Paper: [http://arxiv.org/abs/2608.11514](http://arxiv.org/abs/2608.11514)
 - 2026-03-23, **Single-Subject Multi-View MRI Super-Resolution via Implicit Neural Representations**, Heejong Kim et.al., Paper: [http://arxiv.org/abs/2603.22627](http://arxiv.org/abs/2603.22627)
@@ -979,6 +993,7 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 - 2026-09-29, **S4VY: Segment Anything in Feed-Forward 4D Visual Geometry**, Jingdong Zhang et.al., Paper: [http://arxiv.org/abs/2609.36875](http://arxiv.org/abs/2609.36875)
 - 2026-06-18, **S-Agent: Spatial Tool-Use Elicits Reasoning for Spatial Intelligence**, Yalun Dai et.al., Paper: [http://arxiv.org/abs/2606.20515](http://arxiv.org/abs/2606.20515)
 - 2026-07-15, **RxBrain: Embodied Cognition Foundation Model with Joint Language-Visual Reasoning and Imagination**, Haotian Liang et.al., Paper: [http://arxiv.org/abs/2607.14187](http://arxiv.org/abs/2607.14187)
+- 2026-12-02, **Rover: Interaction-Preserving Video Reshooting**, Chaoyue Song et.al., Paper: [http://arxiv.org/abs/2612.04354](http://arxiv.org/abs/2612.04354)
 - 2026-07-10, **Robustness and Stability Analysis of Differentiable Shift-Variant FBP for Cone-Beam CT under Challenging Acquisition Settings**, Chengze Ye et.al., Paper: [http://arxiv.org/abs/2607.09828](http://arxiv.org/abs/2607.09828)
 - 2026-04-28, **Robustness Evaluation of a Foundation Segmentation Model Under Simulated Domain Shifts in Abdominal CT: Implications for Health Digital Twin Deployment**, Sanghati Basu et.al., Paper: [http://arxiv.org/abs/2604.25685](http://arxiv.org/abs/2604.25685)
 - 2026-09-22, **Robust, Estimator-Agnostic Dynamic 3DGS Compression**, Chenjunjie Wang et.al., Paper: [http://arxiv.org/abs/2609.25633](http://arxiv.org/abs/2609.25633)
@@ -986,6 +1001,7 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 - 2026-07-17, **Robust Monitoring of Arc Welding Processes: A Generalizable Framework with DVAE and Particle Filter**, Yue Cao et.al., Paper: [http://arxiv.org/abs/2607.16013](http://arxiv.org/abs/2607.16013)
 - 2026-04-29, **Robust Grounding with MLLMs Against Occlusion and Small Objects via Language-Guided Semantic Cues**, Beomchan Park et.al., Paper: [http://arxiv.org/abs/2604.24036](http://arxiv.org/abs/2604.24036)
 - 2026-05-29, **Robust Dreamer: Deviation-Aware Latent Gaussian Memory for Action-Controlled AR Video Generation**, Hanlin Chen et.al., Paper: [http://arxiv.org/abs/2605.30855](http://arxiv.org/abs/2605.30855)
+- 2026-12-02, **Robot Only Looks Once: Advancing ERP-Native Open-Vocabulary Panoramic Referring Segmentation for Embodied Target Acquisition and Inspection**, Yunxiao Yang et.al., Paper: [http://arxiv.org/abs/2612.04024](http://arxiv.org/abs/2612.04024)
 - 2026-07-24, **Robot Learning to Communicate through Projected Visual Abstractions**, Danyang Yan et.al., Paper: [http://arxiv.org/abs/2607.22434](http://arxiv.org/abs/2607.22434)
 - 2026-05-25, **RoMo: A Large-Scale, Richly Organized Dataset and Semantic Taxonomy for Human Motion Generation**, Jiahao Zhang et.al., Paper: [http://arxiv.org/abs/2605.26241](http://arxiv.org/abs/2605.26241)
 - 2026-03-24, **Rigid Motion Estimation using Accelerated Iterative Coordinate Descent (REACT) for MR Imaging**, Kwang Eun Jang et.al., Paper: [http://arxiv.org/abs/2603.23096](http://arxiv.org/abs/2603.23096)
@@ -1311,6 +1327,7 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 - 2026-04-27, **Nemotron 3 Nano Omni: Efficient and Open Multimodal Intelligence**, NVIDIA et.al., Paper: [http://arxiv.org/abs/2604.24954](http://arxiv.org/abs/2604.24954)
 - 2026-06-24, **Navigating User Behavior toward Personalized Multimodal Generation**, Hengji Zhou et.al., Paper: [http://arxiv.org/abs/2606.24196](http://arxiv.org/abs/2606.24196)
 - 2026-08-24, **Native-Space 3D CarveMix for Multi-Site T1w Stroke Segmentation**, Dexter Wen Jie Teo et.al., Paper: [http://arxiv.org/abs/2608.23882](http://arxiv.org/abs/2608.23882)
+- 2026-12-02, **Native Autoregressive Few-step Video Diffusion Model**, Haoyu Wu et.al., Paper: [http://arxiv.org/abs/2612.04334](http://arxiv.org/abs/2612.04334)
 - 2026-06-24, **Nanoelectromechanical Systems (NEMS) for Hardware Security in Advanced Packaging**, Himanandhan Reddy Kottur et.al., Paper: [http://arxiv.org/abs/2606.26426](http://arxiv.org/abs/2606.26426)
 - 2026-09-16, **NIMARC-MRI: Abdominal HASTE Dataset and a Baseline U-Net Exposing the Synthetic-to-Real Gap in Low-Resource Motion Correction**, Abdulrazaq A. Zubair et.al., Paper: [http://arxiv.org/abs/2609.19323](http://arxiv.org/abs/2609.19323)
 - 2026-06-22, **NGPS: Structure-Preserving Self-Supervised Denoising via Neighbor-Guided Patch Sampling**, Jaehyun Cho et.al., Paper: [http://arxiv.org/abs/2606.23200](http://arxiv.org/abs/2606.23200)
@@ -1326,6 +1343,7 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 - 2026-08-28, **Multimodal Deep Learning for Uncertainty-Aware Radiation Pneumonitis Risk Prediction**, Jin Yang et.al., Paper: [http://arxiv.org/abs/2608.28937](http://arxiv.org/abs/2608.28937)
 - 2026-05-02, **Multimodal Confidence Modeling in Audio-Visual Quality Assessment**, Mayesha Maliha R. Mithila et.al., Paper: [http://arxiv.org/abs/2605.01219](http://arxiv.org/abs/2605.01219)
 - 2026-06-10, **Multimodal Brain Tumour Classification Using Feature Fusion**, Wajih ul Islam et.al., Paper: [http://arxiv.org/abs/2606.11107](http://arxiv.org/abs/2606.11107)
+- 2026-12-01, **Multimodal AI Detection In Two Words**, Daniel Fein et.al., Paper: [http://arxiv.org/abs/2612.02621](http://arxiv.org/abs/2612.02621)
 - 2026-08-18, **Multimedia Asset Personalization via Multimodal Embeddings at Netflix**, Emma Yanyang Kong et.al., Paper: [http://arxiv.org/abs/2608.18322](http://arxiv.org/abs/2608.18322)
 - 2026-06-13, **Multi-view feature High-order Fusion for Space Weak Object Detection and Segmentation**, Weilong Guo et.al., Paper: [http://arxiv.org/abs/2606.15118](http://arxiv.org/abs/2606.15118)
 - 2026-04-10, **Multi-task Just Recognizable Difference for Video Coding for Machines: Database, Model, and Coding Application**, Junqi Liu et.al., Paper: [http://arxiv.org/abs/2604.09421](http://arxiv.org/abs/2604.09421)
@@ -1462,6 +1480,7 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 - 2026-08-28, **Lossy Event Compression: From Event Stream Distortion to Task Performance**, Zahra Rezaee et.al., Paper: [http://arxiv.org/abs/2608.28429](http://arxiv.org/abs/2608.28429)
 - 2026-08-20, **Loss-Resilient Semantic Communication over Packet-Loss Networks at Extreme-Low Bandwidth**, Shengshi Yao et.al., Paper: [http://arxiv.org/abs/2608.19590](http://arxiv.org/abs/2608.19590)
 - 2026-10-27, **Looping Kooshball: Improved k-space coverage for silent fMRI using 3D coherence trajectories**, David J. Frey et.al., Paper: [http://arxiv.org/abs/2610.38072](http://arxiv.org/abs/2610.38072)
+- 2026-12-01, **Loop2Scenic: A Self-Refining Agentic Framework with Closed-Loop Visual Feedback for Multimodal Safety-Critical Driving Scenario Generation**, Yuan Gao et.al., Paper: [http://arxiv.org/abs/2612.02878](http://arxiv.org/abs/2612.02878)
 - 2026-04-01, **Looking into a Pixel by Nonlinear Unmixing -- A Generative Approach**, Maofeng Tang et.al., Paper: [http://arxiv.org/abs/2604.01141](http://arxiv.org/abs/2604.01141)
 - 2026-09-21, **Look Where It Counts: A Free, Label-Free Visual Evidence Signal for Fine-Grained Vision-Language Reasoning**, Santi Ram Tiwari et.al., Paper: [http://arxiv.org/abs/2609.24244](http://arxiv.org/abs/2609.24244)
 - 2026-10-27, **Longitudinal retinal imaging and auxiliary tasks for discrete-time survival prediction of referable diabetic retinopathy and maculopathy: a retrospective cohort study**, Paul Nderitu et.al., Paper: [http://arxiv.org/abs/2610.37544](http://arxiv.org/abs/2610.37544)
@@ -1478,6 +1497,7 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 - 2026-09-20, **LiteSC: Lightweight Semantic Communication for Robust Wireless Telesurgical Video Transmission**, Zexin Deng et.al., Paper: [http://arxiv.org/abs/2609.23661](http://arxiv.org/abs/2609.23661)
 - 2026-08-22, **LiteEvent-AE: Lightweight Autoencoder for Event-Based Vision on Low-Latency Energy-Constrained Edge Devices**, Riadul Islam et.al., Paper: [http://arxiv.org/abs/2608.21764](http://arxiv.org/abs/2608.21764)
 - 2026-08-18, **LinCa: Accelerating Diffusion Models via Learnable Decomposed Feature Caching**, Jinshan Liu et.al., Paper: [http://arxiv.org/abs/2608.17973](http://arxiv.org/abs/2608.17973)
+- 2026-12-02, **Lightweight No-Reference Video Quality Assessment for Consumer Devices With Dual Heterogeneously Pre-Trained CNNs and Trainable-Range Control**, Sungman Hong et.al., Paper: [http://arxiv.org/abs/2612.03138](http://arxiv.org/abs/2612.03138)
 - 2026-09-01, **Lightweight Interpretable RGB-Guided Hyperspectral Super-Resolution under Real Cross-resolution Misalignment**, Mohamad Jouni et.al., Paper: [http://arxiv.org/abs/2609.01060](http://arxiv.org/abs/2609.01060)
 - 2026-07-28, **Lightweight Image Classification of Raptor Species for Edge Devices: Rare-Species Dataset Expansion via Video Frame Extraction, Knowledge Distillation, and TensorRT Deployment**, Takeshi Nishikawa et.al., Paper: [http://arxiv.org/abs/2607.26238](http://arxiv.org/abs/2607.26238)
 - 2026-04-09, **Lighting-grounded Video Generation with Renderer-based Agent Reasoning**, Ziqi Cai et.al., Paper: [http://arxiv.org/abs/2604.07966](http://arxiv.org/abs/2604.07966)
@@ -1548,6 +1568,7 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 - 2026-05-18, **LUMEN: Low-light Unified Multi-stage Enhancement Network using depth-guided flash, clustering, and attention-based Transformers**, Bibhabasu Debnath et.al., Paper: [http://arxiv.org/abs/2605.17893](http://arxiv.org/abs/2605.17893)
 - 2026-04-17, **LOD-Net: Locality-Aware 3D Object Detection Using Multi-Scale Transformer Network**, Mustaqeem Khan et.al., Paper: [http://arxiv.org/abs/2604.16696](http://arxiv.org/abs/2604.16696)
 - 2026-05-19, **LMM-Track4D: Eliciting 4D Dynamic Reasoning in LMMs via Trajectory-Grounded Dialogue**, Chaoyue Li et.al., Paper: [http://arxiv.org/abs/2605.19390](http://arxiv.org/abs/2605.19390)
+- 2026-12-02, **LLM Report Pseudo-Labeling for Multi-Label Knee MRI Classification: Shared Errors, Bounded Student Gains, and Evaluation Pitfalls**, Sanghyeok Park et.al., Paper: [http://arxiv.org/abs/2612.03312](http://arxiv.org/abs/2612.03312)
 - 2026-08-31, **LISynSeg: Data-Centric Label-to-Image Synthesis for Cross-Modality Whole-Heart Segmentation**, Jiacheng Wang et.al., Paper: [http://arxiv.org/abs/2608.31073](http://arxiv.org/abs/2608.31073)
 - 2026-09-29, **LIFT: Layout-In-Future Video Generation under Large Viewpoint Change via On-Policy Self-Distillation**, Shengxiang Ji et.al., Paper: [http://arxiv.org/abs/2609.38146](http://arxiv.org/abs/2609.38146)
 - 2026-11-17, **LIC-Audit: How Comparable Are Reported Gains in Learned Image Compression?**, Haisheng Fu et.al., Paper: [http://arxiv.org/abs/2611.23419](http://arxiv.org/abs/2611.23419)
@@ -1654,6 +1675,7 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 - 2026-07-14, **IQA-T1: Tool-based Visual Evidence Reasoning for Image Quality Assessment**, Jinjian Wu et.al., Paper: [http://arxiv.org/abs/2607.12375](http://arxiv.org/abs/2607.12375)
 - 2026-10-30, **IGDA-ICMH: an Importance Guided Feature and Network Dual Adaptation Framework towards Image Compression for Machine and Human Vision**, Yanbo Gao et.al., Paper: [http://arxiv.org/abs/2610.41924](http://arxiv.org/abs/2610.41924)
 - 2026-08-20, **ID-VTG: Image-Disambiguated Video Temporal Grounding**, Minghang Zheng et.al., Paper: [http://arxiv.org/abs/2608.20127](http://arxiv.org/abs/2608.20127)
+- 2026-12-02, **IC-TokComm: Coordinating Importance and Context for Wireless Image Token Communication**, Junyong Shin et.al., Paper: [http://arxiv.org/abs/2612.02960](http://arxiv.org/abs/2612.02960)
 - 2026-07-29, **I2VShield: An Efficient Proactive Defense Framework against DiT-based Image-to-Video Models**, Yimao Guo et.al., Paper: [http://arxiv.org/abs/2607.25522](http://arxiv.org/abs/2607.25522)
 - 2026-04-18, **Hyperspectral Unmixing Hierarchies**, Joseph L. Garrett et.al., Paper: [http://arxiv.org/abs/2604.16969](http://arxiv.org/abs/2604.16969)
 - 2026-08-06, **Hyperspectral Calibration Detection: A Novel Concept For Change Detection With Unsupervised Incremental Safe Pseudo-Labeling Implementation**, Chia-Hsiang Lin et.al., Paper: [http://arxiv.org/abs/2608.06028](http://arxiv.org/abs/2608.06028)
@@ -1690,6 +1712,7 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 - 2026-09-16, **Highly accelerated 3D Cartesian MPnRAGE with implicit neural representation reconstruction**, Natascha Niessen et.al., Paper: [http://arxiv.org/abs/2609.18589](http://arxiv.org/abs/2609.18589)
 - 2026-05-15, **Highly Detailed and Generalizable Broadleaf Tree Crown Instance Segmentation from UAV Imagery**, Mitsutaka Nakada et.al., Paper: [http://arxiv.org/abs/2605.15673](http://arxiv.org/abs/2605.15673)
 - 2026-10-13, **High-resolution retinal matrix imaging via computational motion and aberration correction**, Aymeric Melt et.al., Paper: [http://arxiv.org/abs/2610.19245](http://arxiv.org/abs/2610.19245)
+- 2026-12-02, **High-Resolution and High-Precision CT Reconstruction Using Quantum Annealing under a Limited Qubit Budget**, Ao Wang et.al., Paper: [http://arxiv.org/abs/2612.03117](http://arxiv.org/abs/2612.03117)
 - 2026-11-03, **High-Resolution Quantitative MRI Using Contrast-Domain Multiscale Energy (MuSE) Regularization**, Rushdi Rusho et.al., Paper: [http://arxiv.org/abs/2611.05132](http://arxiv.org/abs/2611.05132)
 - 2026-06-11, **High-Fidelity Video Compression based on Invertible Neural Transform and Implicit Conditioning**, Siyue Teng et.al., Paper: [http://arxiv.org/abs/2606.13957](http://arxiv.org/abs/2606.13957)
 - 2026-06-23, **High-Fidelity Synthetic Transmission Electron Microscopy Image Generation Using Diffusion Probabilistic Models for Data-Limited Semiconductor Metrology**, Johannes Boehm et.al., Paper: [http://arxiv.org/abs/2606.24817](http://arxiv.org/abs/2606.24817)
@@ -1814,6 +1837,7 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 - 2026-11-11, **From Concepts to Interactions: Dynamic Graph Semantic Recomposition for Safe Visual Generation**, Qinghui Gong et.al., Paper: [http://arxiv.org/abs/2611.15149](http://arxiv.org/abs/2611.15149)
 - 2026-03-18, **FrescoDiffusion: 4K Image-to-Video with Prior-Regularized Tiled Diffusion**, Hugo Caselles-Dupré et.al., Paper: [http://arxiv.org/abs/2603.17555](http://arxiv.org/abs/2603.17555)
 - 2026-06-17, **FrequencyFormer: A Co-Designed Sensor-to-Processor Pipeline for Frequency-Domain Vision Transformer Inference**, Chengwei Zhou et.al., Paper: [http://arxiv.org/abs/2606.19574](http://arxiv.org/abs/2606.19574)
+- 2026-12-01, **Frequency-Steered VAEs: Restoring Fine Details in Low-Resolution Latents**, Manushree Vasu et.al., Paper: [http://arxiv.org/abs/2612.02680](http://arxiv.org/abs/2612.02680)
 - 2026-11-24, **Frame geometry, fascicle extrapolation and leaderboard overfitting in muscle ultrasound**, Soheil Kooklan et.al., Paper: [http://arxiv.org/abs/2611.33539](http://arxiv.org/abs/2611.33539)
 - 2026-09-03, **Fractional-Order Adaptive Motion Magnification: Phase-Reliability Weighting for Noise-Constrained Video Amplification**, Alejandro Garnung Menéndez et.al., Paper: [http://arxiv.org/abs/2609.04502](http://arxiv.org/abs/2609.04502)
 - 2026-05-20, **Fractal triangular search: a metaheuristic for image content search**, Erick O. Rodrigues et.al., Paper: [http://arxiv.org/abs/2605.21559](http://arxiv.org/abs/2605.21559)
@@ -1838,6 +1862,7 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 - 2026-06-09, **FlexiBrain: Resolution-Agnostic Voxel-Level Encoding for Native fMRI**, Mo Wang et.al., Paper: [http://arxiv.org/abs/2606.11500](http://arxiv.org/abs/2606.11500)
 - 2026-03-16, **FlatLands: Generative Floormap Completion From a Single Egocentric View**, Subhransu S. Bhattacharjee et.al., Paper: [http://arxiv.org/abs/2603.16016](http://arxiv.org/abs/2603.16016)
 - 2026-11-19, **FirstCross: Convex Single-Photon 3D Reconstruction from Sparse Views**, Chi-Wei Lee et.al., Paper: [http://arxiv.org/abs/2611.26321](http://arxiv.org/abs/2611.26321)
+- 2026-12-02, **Finite Element Modeling of Gliomas from Multimodal MRI for Biomechanical Analysis**, Enamul H. Bhuiyan et.al., Paper: [http://arxiv.org/abs/2612.04068](http://arxiv.org/abs/2612.04068)
 - 2026-11-04, **Finite Element Elastographic Analysis of Kidney MRI for Computational Assessment of Chronic Kidney Disease**, A. Bhattacharjee et.al., Paper: [http://arxiv.org/abs/2611.07135](http://arxiv.org/abs/2611.07135)
 - 2026-06-16, **Fine-UNETR for PSMA PET/CT Lesion Segmentation: Automated Tumor Quantification and Overall Survival Stratification in Prostate Cancer**, Mansour Abtahi et.al., Paper: [http://arxiv.org/abs/2606.17570](http://arxiv.org/abs/2606.17570)
 - 2026-06-16, **Feynman Kac Reweighted Schrödinger Bridge Matching for Surface-Based Tau PET Harmonization**, Jianwei Zhang et.al., Paper: [http://arxiv.org/abs/2606.17420](http://arxiv.org/abs/2606.17420)
@@ -2002,6 +2027,7 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 - 2026-03-23, **Drop-In Perceptual Optimization for 3D Gaussian Splatting**, Ezgi Ozyilkan et.al., Paper: [http://arxiv.org/abs/2603.23297](http://arxiv.org/abs/2603.23297)
 - 2026-09-06, **Drones as Annotators: Amodal 3D Auto-Labeling for Ground LiDAR with Aerial Priors**, Tianheng Zhu et.al., Paper: [http://arxiv.org/abs/2609.06819](http://arxiv.org/abs/2609.06819)
 - 2026-04-14, **DroneScan-YOLO: Redundancy-Aware Lightweight Detection for Tiny Objects in UAV Imagery**, Yann V. Bellec et.al., Paper: [http://arxiv.org/abs/2604.13278](http://arxiv.org/abs/2604.13278)
+- 2026-12-02, **DriveBlox: Driving Video Generation from Code-Defined Blocks World with Instance-Level Memory**, Min-Seop Kwak et.al., Paper: [http://arxiv.org/abs/2612.04169](http://arxiv.org/abs/2612.04169)
 - 2026-05-04, **DriftDecode: One-Step Wireless Image Decoding via Drifting-Inspired Detail Recovery**, Jingwen Fu et.al., Paper: [http://arxiv.org/abs/2605.02325](http://arxiv.org/abs/2605.02325)
 - 2026-06-15, **DreamX-World 1.0: A General-Purpose Interactive World Model**,  DreamX Team et.al., Paper: [http://arxiv.org/abs/2606.16993](http://arxiv.org/abs/2606.16993)
 - 2026-08-01, **DreamTraj: Generating 6-DoF Object Trajectories by Reading Unrendered Video Diffusion Latents**, Tongsheng Ding et.al., Paper: [http://arxiv.org/abs/2608.00486](http://arxiv.org/abs/2608.00486)
@@ -2174,6 +2200,7 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 - 2026-06-04, **Compute-Optimal Network Design for Echocardiography Myocardial Segmentation and Perfusion Quantification using Neural Scaling Laws**, Clara Rodrigo González et.al., Paper: [http://arxiv.org/abs/2606.06725](http://arxiv.org/abs/2606.06725)
 - 2026-09-03, **Computationally Efficient Pathology Segmentation using Knowledge Distillation from Foundation Models**, Jiaqi Lv et.al., Paper: [http://arxiv.org/abs/2609.03947](http://arxiv.org/abs/2609.03947)
 - 2026-07-16, **Compression of 3D Gaussian Splatting Data Using GPU-friendly Graphics Texture Coding**, Amir Said et.al., Paper: [http://arxiv.org/abs/2607.14513](http://arxiv.org/abs/2607.14513)
+- 2026-12-01, **Compression for Which Machine? On the Effects of Downstream Task-Models on Learned Compression**, Alon Harell et.al., Paper: [http://arxiv.org/abs/2612.02881](http://arxiv.org/abs/2612.02881)
 - 2026-09-17, **Compression Hurts, Pooling Helps: Information Loss in Rayleigh-Scale Estimation from B-Mode Ultrasound**, D. Hudson Smith et.al., Paper: [http://arxiv.org/abs/2609.19525](http://arxiv.org/abs/2609.19525)
 - 2026-09-01, **Compressing AI Traffic: Standardized Neural Network Coding of Visual-Token Representations in Split Vision-Language Inference**, Reza Heidari et.al., Paper: [http://arxiv.org/abs/2609.01200](http://arxiv.org/abs/2609.01200)
 - 2026-07-06, **CompressedVQA-AEV: Full-Reference and No-Reference Quality Assessment Models for Asymmetric Encoded Videos**, Wei Sun et.al., Paper: [http://arxiv.org/abs/2607.04606](http://arxiv.org/abs/2607.04606)
@@ -2308,6 +2335,7 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 - 2026-11-06, **Beyond Segmentation: Enriching ImageCAS with Coronary Ostia Landmarks, Rooted Centerline Graphs, and Open-Weight Localization Models**, Matteo Leccardi et.al., Paper: [http://arxiv.org/abs/2611.09714](http://arxiv.org/abs/2611.09714)
 - 2026-07-10, **Beyond Metadata: CAPRA for Hidden Subgroup Analysis under Missing Metadata in Medical Imaging**, Yawen Li et.al., Paper: [http://arxiv.org/abs/2607.09102](http://arxiv.org/abs/2607.09102)
 - 2026-09-29, **Beyond Legibility: Benchmarking Visual Text Rendering and In-Place Editing in Unified Video Generation**, Ziying Zhang et.al., Paper: [http://arxiv.org/abs/2609.36598](http://arxiv.org/abs/2609.36598)
+- 2026-12-02, **Beyond Image Stitching: A Novel Formulation of Image Stitching Based on Geometric and Photometric Consistency**, Yuki Kondo et.al., Paper: [http://arxiv.org/abs/2612.03142](http://arxiv.org/abs/2612.03142)
 - 2026-09-23, **Beyond Future Prediction: Denoising as Generative Adaptation for Robot Control**, Zanyi Wang et.al., Paper: [http://arxiv.org/abs/2609.28339](http://arxiv.org/abs/2609.28339)
 - 2026-09-02, **Beyond Blur: A Semantic Tri-view Pipeline for Teledermatology Gradability via Skin Micro-relief**, Robert Engel et.al., Paper: [http://arxiv.org/abs/2609.03095](http://arxiv.org/abs/2609.03095)
 - 2026-06-17, **Beyond Algorithms: Conceptual Innovation in Medical Imaging AI**, Mark A. Anastasio et.al., Paper: [http://arxiv.org/abs/2606.19270](http://arxiv.org/abs/2606.19270)
@@ -2337,8 +2365,10 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 - 2026-08-04, **Automatic Patient-Specific Microwave Ablation Planning Accelerated by a Physics-Guided Deep Learning Model**, Seonaeng Cho et.al., Paper: [http://arxiv.org/abs/2608.03086](http://arxiv.org/abs/2608.03086)
 - 2026-08-11, **Automatic Field-of-View Adjustment for a View-Expansive Microscope via LSTM-Based Gaze and Pipette Motion Interpretation**, Kenta Yokoe et.al., Paper: [http://arxiv.org/abs/2608.10401](http://arxiv.org/abs/2608.10401)
 - 2026-05-02, **Automatic Aberration Correction for Transcranial Functional and Super-Resolution Ultrasound Imaging in Rodents and Nonhuman Primates**, Paul Xing et.al., Paper: [http://arxiv.org/abs/2605.01538](http://arxiv.org/abs/2605.01538)
+- 2026-12-02, **Automated Platelet Subpopulation Analysis Using Deep Learning and Stability-Aware Clustering: Preliminary Study in Hemodialysis Patients**, Michael Selasi Dzamesi-Fiagbenu et.al., Paper: [http://arxiv.org/abs/2612.03664](http://arxiv.org/abs/2612.03664)
 - 2026-11-12, **Automated PD-L1 Tumor Proportion Scoring with Uncertainty-Guided Triage in Non-Small Cell Lung Cancer**, Kesi Xu et.al., Paper: [http://arxiv.org/abs/2611.16907](http://arxiv.org/abs/2611.16907)
 - 2026-09-09, **Automated Mobile Video Objective Testing System**, Eric Petajan et.al., Paper: [http://arxiv.org/abs/2609.09579](http://arxiv.org/abs/2609.09579)
+- 2026-12-02, **AutoCache: Agent-Designed Caching for Image and Video Generation**, Canyu Shen et.al., Paper: [http://arxiv.org/abs/2612.03856](http://arxiv.org/abs/2612.03856)
 - 2026-10-13, **Augmenting Real-time Visualization in Minimally Invasive Surgery with Particle Filtering and Depth-Aware Occlusion Handling**, Anuska Sarkar et.al., Paper: [http://arxiv.org/abs/2610.18422](http://arxiv.org/abs/2610.18422)
 - 2026-04-29, **AttriBE: Quantifying Attribute Expressivity in Body Embeddings for Recognition and Identification**, Basudha Pal et.al., Paper: [http://arxiv.org/abs/2604.27218](http://arxiv.org/abs/2604.27218)
 - 2026-04-21, **Attention-based Multi-modal Deep Learning Model of Spatio-temporal Crop Yield Prediction with Satellite, Soil and Climate Data**, Gopal Krishna Shyam et.al., Paper: [http://arxiv.org/abs/2604.19217](http://arxiv.org/abs/2604.19217)
@@ -2439,6 +2469,7 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 - 2026-04-03, **ARIQA-3DS: A Stereoscopic Image Quality Assessment Dataset for Realistic Augmented Reality**, Aymen Sekhri et.al., Paper: [http://arxiv.org/abs/2604.03112](http://arxiv.org/abs/2604.03112)
 - 2026-04-14, **ARGen: Affect-Reinforced Generative Augmentation towards Vision-based Dynamic Emotion Perception**, Huanzhen Wang et.al., Paper: [http://arxiv.org/abs/2604.12255](http://arxiv.org/abs/2604.12255)
 - 2026-08-26, **APT: Accelerating Diffusion Transformers via Attention Probability-Guided Pruning and Quantization**, Sungyeob Yoo et.al., Paper: [http://arxiv.org/abs/2608.25380](http://arxiv.org/abs/2608.25380)
+- 2026-12-02, **AOG-Net: Adaptive Ocean Graph Learning and Bidirectional Mamba Network for Sea Surface Temperature Forecasting**, Xiaowei Zhou et.al., Paper: [http://arxiv.org/abs/2612.02988](http://arxiv.org/abs/2612.02988)
 - 2026-04-10, **AMO-ENE: Attention-based Multi-Omics Fusion Model for Outcome Prediction in Extra Nodal Extension and HPV-associated Oropharyngeal Cancer**, Gautier Hénique et.al., Paper: [http://arxiv.org/abs/2604.09280](http://arxiv.org/abs/2604.09280)
 - 2026-08-05, **AI-based single-shot structured-light depth reconstruction for real-time laparoscopic surgical guidance**, Wayne Wonseok Rodgers et.al., Paper: [http://arxiv.org/abs/2608.05109](http://arxiv.org/abs/2608.05109)
 - 2026-10-24, **AI-assisted design and analysis of experiments with unstructured treatments**, Eli Ben-Michael et.al., Paper: [http://arxiv.org/abs/2610.33818](http://arxiv.org/abs/2610.33818)
@@ -2539,7 +2570,7 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 - 2026-08-08, **$\texttt{DisMorph}$ : learning to disentangle technical distortions from true biological change**, Jingru Fu et.al., Paper: [http://arxiv.org/abs/2608.08173](http://arxiv.org/abs/2608.08173)
 - 2026-05-17, **$\textit{Don't Guess, Just Ask}$ : Resolving Ambiguity in Referring Segmentation via Multi-turn Clarification**, Yuting Yang et.al., Paper: [http://arxiv.org/abs/2605.17531](http://arxiv.org/abs/2605.17531)
 
-<p align=right>(<a href=#updated-on-20261201>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261203>back to top</a>)</p>
 
 ## Video Editing
 
@@ -2576,7 +2607,7 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 - 2026-03-25, **Accelerating Diffusion-based Video Editing via Heterogeneous Caching: Beyond Full Computing at Sampled Denoising Timestep**, Tianyi Liu et.al., Paper: [http://arxiv.org/abs/2603.24260](http://arxiv.org/abs/2603.24260)
 - 2026-03-25, **AVControl: Efficient Framework for Training Audio-Visual Controls**, Matan Ben-Yosef et.al., Paper: [http://arxiv.org/abs/2603.24793](http://arxiv.org/abs/2603.24793)
 
-<p align=right>(<a href=#updated-on-20261201>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261203>back to top</a>)</p>
 
 ## Diffusion Models
 
@@ -2755,7 +2786,7 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 - 2026-04-07, **Lipschitz regularity in Flow Matching and Diffusion Models: sharp sampling rates and functional inequalities**, Arthur Stéphanovitch et.al., Paper: [http://arxiv.org/abs/2604.06065](http://arxiv.org/abs/2604.06065)
 - 2026-03-26, **Lingshu-Cell: A generative cellular world model for transcriptome modeling toward virtual cells**, Han Zhang et.al., Paper: [http://arxiv.org/abs/2603.25240](http://arxiv.org/abs/2603.25240)
 - 2026-03-26, **Lightweight GenAI for Network Traffic Synthesis: Fidelity, Augmentation, and Classification**, Giampaolo Bovenzi et.al., Paper: [http://arxiv.org/abs/2603.25507](http://arxiv.org/abs/2603.25507)
-- 2026-11-25, **LiDAR Intensity Reconstruction with Limited Real Data: An Architecture Benchmark under Fixed-Epoch Training**, Christopher M. Coovrey et.al., Paper: [http://arxiv.org/abs/2611.34724](http://arxiv.org/abs/2611.34724)
+- 2026-12-01, **LiDAR Intensity Reconstruction with Limited Real Data: An Architecture Benchmark under Fixed-Epoch Training**, Christopher M. Coovrey et.al., Paper: [http://arxiv.org/abs/2611.34724](http://arxiv.org/abs/2611.34724)
 - 2026-03-17, **Leveling3D: Leveling Up 3D Reconstruction with Feed-Forward 3D Gaussian Splatting and Geometry-Aware Generation**, Yiming Huang et.al., Paper: [http://arxiv.org/abs/2603.16211](http://arxiv.org/abs/2603.16211)
 - 2026-09-08, **Let It Go or Learn to Self-Correct: Continuous Diffusion for Constrained Discrete Tasks**, Mariia Drozdova et.al., Paper: [http://arxiv.org/abs/2609.09009](http://arxiv.org/abs/2609.09009)
 - 2026-06-13, **Lesion-DDPM: Lesion-Enhanced 3D Diffusion for MS MRI Synthesis**, Weidong Zhang et.al., Paper: [http://arxiv.org/abs/2606.15457](http://arxiv.org/abs/2606.15457)
@@ -2778,6 +2809,7 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 - 2026-03-30, **Intrinsically ultralow thermal conductivity in all-inorganic superatomic bulk crystals**, Mingzhang Yang et.al., Paper: [http://arxiv.org/abs/2603.28267](http://arxiv.org/abs/2603.28267)
 - 2026-04-05, **InsTraj: Instructing Diffusion Models with Travel Intentions to Generate Real-world Trajectories**, Yuanshao Zhu et.al., Paper: [http://arxiv.org/abs/2604.04106](http://arxiv.org/abs/2604.04106)
 - 2026-05-27, **Inpainting-Style Conditional Diffusion for Multivariable Time Series Forecasting**, Kourosh Kiani et.al., Paper: [http://arxiv.org/abs/2605.28324](http://arxiv.org/abs/2605.28324)
+- 2026-12-01, **Inference-time noise as a control axis for frozen diffusion models**, Hamidreza Behjoo et.al., Paper: [http://arxiv.org/abs/2612.01015](http://arxiv.org/abs/2612.01015)
 - 2026-04-21, **Industrial Surface Defect Detection via Diffusion Generation and Asymmetric Student-Teacher Network**, Shuo Feng et.al., Paper: [http://arxiv.org/abs/2604.19240](http://arxiv.org/abs/2604.19240)
 - 2026-04-07, **Improving Controllable Generation: Faster Training and Better Performance via $x_0$ -Supervision**, Amadou S. Sangare et.al., Paper: [http://arxiv.org/abs/2604.05761](http://arxiv.org/abs/2604.05761)
 - 2026-08-22, **Improved denoising diffusion probabilistic models with efficient non-diagonal covariance modeling**, Rui Xia et.al., Paper: [http://arxiv.org/abs/2608.21972](http://arxiv.org/abs/2608.21972)
@@ -2819,6 +2851,7 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 - 2026-03-19, **Foundations of Schrödinger Bridges for Generative Modeling**, Sophia Tang et.al., Paper: [http://arxiv.org/abs/2603.18992](http://arxiv.org/abs/2603.18992)
 - 2026-11-10, **Forward-Value Discretization: Faster Stochastic Diffusion Sampling Without High-Order Approximation**, Yuchen Jiao et.al., Paper: [http://arxiv.org/abs/2611.14328](http://arxiv.org/abs/2611.14328)
 - 2026-04-07, **FoleyDesigner: Immersive Stereo Foley Generation with Precise Spatio-Temporal Alignment for Film Clips**, Mengtian Li et.al., Paper: [http://arxiv.org/abs/2604.05731](http://arxiv.org/abs/2604.05731)
+- 2026-11-30, **FlowStride: Few-Step Flow Matching Policies for Distilling Multi-Gait Humanoid Locomotion**, Savio Williams et.al., Paper: [http://arxiv.org/abs/2611.41600](http://arxiv.org/abs/2611.41600)
 - 2026-08-21, **FlowSem: Flow Matching for Adaptive Wireless Image Transmission in Semantic Communication**, Arnab Emon et.al., Paper: [http://arxiv.org/abs/2608.21651](http://arxiv.org/abs/2608.21651)
 - 2026-09-15, **FlowATC: Aircraft Trajectory Prediction via Flow Matching**, Mathurin Petit et.al., Paper: [http://arxiv.org/abs/2609.16528](http://arxiv.org/abs/2609.16528)
 - 2026-11-23, **Flood forecasting using a physics-guided conditional denoising diffusion probabilistic model**, Omar Sallam et.al., Paper: [http://arxiv.org/abs/2611.31212](http://arxiv.org/abs/2611.31212)
@@ -2857,6 +2890,7 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 - 2026-06-12, **Diffusion-Refined Segmentation and Vision-Language Interpretation for Pediatric Brain Tumor MRI**, Wentao Ke et.al., Paper: [http://arxiv.org/abs/2606.14072](http://arxiv.org/abs/2606.14072)
 - 2026-04-02, **Diffusion-Guided Adversarial Perturbation Injection for Generalizable Defense Against Facial Manipulations**, Yue Li et.al., Paper: [http://arxiv.org/abs/2604.01635](http://arxiv.org/abs/2604.01635)
 - 2026-09-18, **Diffusion-Based Super-Resolution of Adriatic Sea Oceanographic Fields**, Rajat Srivastava et.al., Paper: [http://arxiv.org/abs/2609.22574](http://arxiv.org/abs/2609.22574)
+- 2026-12-02, **Diffusion on a Continuous Latent Space for Contextual Combinatorial Optimization**, Gilles Févry et.al., Paper: [http://arxiv.org/abs/2612.03562](http://arxiv.org/abs/2612.03562)
 - 2026-04-06, **Diffusion of PeV Cosmic Rays in the Turbulent and Multiphase Interstellar Medium**, Yue Hu et.al., Paper: [http://arxiv.org/abs/2604.04814](http://arxiv.org/abs/2604.04814)
 - 2026-09-01, **Diffusion models for eye-gaze trajectory generation using position and velocity representations**, Laxman Basnet et.al., Paper: [http://arxiv.org/abs/2609.05522](http://arxiv.org/abs/2609.05522)
 - 2026-06-15, **Diffusion Offline Reinforcement Learning for Fair and Energy-Efficient UAV-Assisted Wireless Networks**, Eslam Eldeeb et.al., Paper: [http://arxiv.org/abs/2606.16331](http://arxiv.org/abs/2606.16331)
@@ -2942,6 +2976,7 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 - 2026-03-20, **A distribution-free lattice Boltzmann method for compartmental reaction-diffusion systems with application to epidemic modelling**, Alessandro De Rosis et.al., Paper: [http://arxiv.org/abs/2603.19789](http://arxiv.org/abs/2603.19789)
 - 2026-03-18, **A Tutorial on Learning-Based Radio Map Construction: Data, Paradigms, and Physics-Awarenes**, Xiucheng Wang et.al., Paper: [http://arxiv.org/abs/2603.17499](http://arxiv.org/abs/2603.17499)
 - 2026-05-27, **A Tutorial on Diffusion Theory: From Differential Equations to Diffusion Models**, Jiayi Fu et.al., Paper: [http://arxiv.org/abs/2605.22586](http://arxiv.org/abs/2605.22586)
+- 2026-11-29, **A Theoretical Perspective on DDPM: The Denoising Process as an Exact Reverse-Time Diffusion**, Yuanqiu Mo et.al., Paper: [http://arxiv.org/abs/2611.39256](http://arxiv.org/abs/2611.39256)
 - 2026-03-26, **A Reaction-Advection-Diffusion Model to describe Non-Uniformities in Colorimetric Sensing using Thin Porous Substrates**, Kulkarni Namratha et.al., Paper: [http://arxiv.org/abs/2603.25124](http://arxiv.org/abs/2603.25124)
 - 2026-04-02, **A Conditional Denoising Diffusion Probabilistic Model for RFI Mitigation in Synthetic Aperture Interferometric Radiometer**, Yuankai Luo et.al., Paper: [http://arxiv.org/abs/2604.01531](http://arxiv.org/abs/2604.01531)
 - 2026-03-25, **3D-LLDM: Label-Guided 3D Latent Diffusion Model for Improving High-Resolution Synthetic MR Imaging in Hepatic Structure Segmentation**, Kyeonghun Kim et.al., Paper: [http://arxiv.org/abs/2603.23845](http://arxiv.org/abs/2603.23845)
@@ -2949,7 +2984,7 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 - 2026-03-30, **$R_{dm}$ : Re-conceptualizing Distribution Matching as a Reward for Diffusion Distillation**, Linqian Fan et.al., Paper: [http://arxiv.org/abs/2603.28460](http://arxiv.org/abs/2603.28460)
 - 2026-03-17, **$D^3$-RSMDE: 40$\times$ Faster and High-Fidelity Remote Sensing Monocular Depth Estimation**, Ruizhi Wang et.al., Paper: [http://arxiv.org/abs/2603.16362](http://arxiv.org/abs/2603.16362)
 
-<p align=right>(<a href=#updated-on-20261201>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261203>back to top</a>)</p>
 
 ## Real-time Generation
 
@@ -2987,7 +3022,7 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 - 2026-03-23, **Adaptive Video Distillation: Mitigating Oversaturation and Temporal Collapse in Few-Step Generation**, Yuyang You et.al., Paper: [http://arxiv.org/abs/2603.21864](http://arxiv.org/abs/2603.21864)
 - 2026-03-31, **$R_\text{dm}$ : Re-conceptualizing Distribution Matching as a Reward for Diffusion Distillation**, Linqian Fan et.al., Paper: [http://arxiv.org/abs/2603.28460](http://arxiv.org/abs/2603.28460)
 
-<p align=right>(<a href=#updated-on-20261201>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261203>back to top</a>)</p>
 
 ## DiT Acceleration
 
@@ -3007,7 +3042,7 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 - 2025-05-16, **Attend to Not Attended: Structure-then-Detail Token Merging for Post-training DiT Acceleration**, Haipeng Fang et.al., Paper: [http://arxiv.org/abs/2505.11707](http://arxiv.org/abs/2505.11707)
 - 2026-03-13, **AccelAes: Accelerating Diffusion Transformers for Training-Free Aesthetic-Enhanced Image Generation**, Xuanhua Yin et.al., Paper: [http://arxiv.org/abs/2603.12575](http://arxiv.org/abs/2603.12575)
 
-<p align=right>(<a href=#updated-on-20261201>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261203>back to top</a>)</p>
 
 Notes: 
 
