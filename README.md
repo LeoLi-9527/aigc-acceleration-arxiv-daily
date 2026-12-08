@@ -29,6 +29,12 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-07**|**LynnReal-Omni 2.0: Scaling Agentic Multimodal Video Models with a Director LLM for 1080p Film Production and World Interaction**|Xiaofeng Mao et.al.|[2612.11071](http://arxiv.org/abs/2612.11071)|null|
+|**2026-12-07**|**Noise Forcing: Noise-Aware Teacher Supervision for Few-Step Visual Generation**|Yijing Cui et.al.|[2612.10879](http://arxiv.org/abs/2612.10879)|null|
+|**2026-12-07**|**Temporally Rotated Contrast Guidance for Text-to-Video Diffusion Models**|Dongze Wu et.al.|[2612.10182](http://arxiv.org/abs/2612.10182)|null|
+|**2026-12-06**|**Omni2Vec: From Omni-Modal Language Models to Unified Embeddings**|Xuan Lu et.al.|[2612.09747](http://arxiv.org/abs/2612.09747)|null|
+|**2026-12-05**|**TASC: Sparse Attention for Video Diffusion with User-Specified Speedup Targets**|Hossein Entezari Zarch et.al.|[2612.09221](http://arxiv.org/abs/2612.09221)|null|
+|**2026-12-05**|**CultureLens: Steerable Human-AI Video Storytelling with Cultural Transcreation Strategies**|Xiangze Meng et.al.|[2612.08975](http://arxiv.org/abs/2612.08975)|null|
 |**2026-12-04**|**EIDORA: The Embedding Space Explorer for Collection Data**|Tillmann Ohm et.al.|[2612.07877](http://arxiv.org/abs/2612.07877)|null|
 |**2026-12-04**|**Beyond Pixels: Grounding Video World Models with State-Centric Information**|Alyx Liao et.al.|[2612.07837](http://arxiv.org/abs/2612.07837)|null|
 |**2026-12-03**|**AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression**|Yuchao Gu et.al.|[2612.05524](http://arxiv.org/abs/2612.05524)|null|
@@ -521,6 +527,26 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-07**|**Fantastic Tokens and Where to Edit Them: Fast, Faithful Editing with Sparse Edit Maps**|Chih-Hao Lin et.al.|[2612.11698](http://arxiv.org/abs/2612.11698)|null|
+|**2026-12-07**|**WorldBind: Explicit Correspondence Makes 4D Composition Easy**|Jiahan Zhang et.al.|[2612.11686](http://arxiv.org/abs/2612.11686)|null|
+|**2026-12-07**|**Short Hops, Long Plans: Training-Free Long-Horizon Planning with JEPA World Models**|Tal Oved et.al.|[2612.11606](http://arxiv.org/abs/2612.11606)|null|
+|**2026-12-07**|**Arbitrary Wave Compounding for 4D Transcranial Functional Ultrasound Imaging**|Hatim Belgharbi et.al.|[2612.11589](http://arxiv.org/abs/2612.11589)|null|
+|**2026-12-07**|**VLX-Decide: A System One Model for Multimodal Agents across Digital and Physical Environments**|Tiancheng Zhao et.al.|[2612.11416](http://arxiv.org/abs/2612.11416)|null|
+|**2026-12-07**|**Model-Aware Rate-Distortion Benchmarks and Operating-Point Information Requirements for Task-Oriented Source Coding**|Andriy Enttsel et.al.|[2612.11365](http://arxiv.org/abs/2612.11365)|null|
+|**2026-12-07**|**MedGRES: Generalized Referring Expression Segmentation of Anatomy in CT and MRI**|Chiara Albisani et.al.|[2612.11265](http://arxiv.org/abs/2612.11265)|null|
+|**2026-12-07**|**GloSAR-CDC: A Global-Scale Benchmark for Bi-Temporal SAR Change Detection and Change Captioning**|Jinqi Zhang et.al.|[2612.11056](http://arxiv.org/abs/2612.11056)|null|
+|**2026-12-07**|**PhoST-Field: Self-Supervised Continuous 4D Fluorescence Denoising under Nonstationary Photon Statistics**|Cunmin Zhao et.al.|[2612.10805](http://arxiv.org/abs/2612.10805)|null|
+|**2026-12-07**|**From Scratch: Implicit Neural Representations vs State-of-the-art Methods for MP2RAGE Reconstruction**|Natascha Niessen et.al.|[2612.10696](http://arxiv.org/abs/2612.10696)|null|
+|**2026-12-07**|**Decide Motion Before Pixels: Planning Object Motion for Image-to-Video Generation**|Ruoliu Yang et.al.|[2612.10531](http://arxiv.org/abs/2612.10531)|null|
+|**2026-12-07**|**HOST-CT: lesion-aware holistic organ-structured tokens for compact CT representations**|Sebastian Ziegelmayer et.al.|[2612.10519](http://arxiv.org/abs/2612.10519)|null|
+|**2026-12-07**|**DeDP-KD: Decoupled Prompting for Robust Glioma Segmentation with Missing MRI Sequences**|Hongzhao Chen et.al.|[2612.10508](http://arxiv.org/abs/2612.10508)|null|
+|**2026-12-07**|**Coarse-to-Sparse Diffusion for Efficient Image and Video Generation**|Howard Xiao et.al.|[2612.10446](http://arxiv.org/abs/2612.10446)|null|
+|**2026-12-07**|**EvECam: Joint Frame Synthesis and Exposure Fusion with Events and Video Diffusion**|Kevin Tandi et.al.|[2612.10375](http://arxiv.org/abs/2612.10375)|null|
+|**2026-12-07**|**$T_2$ -Sensitive Multispectral Magnetic Resonance Thermometry Near a Titanium Implant with Sub-Minute View-Sharing Acquisition: A Phantom Feasibility Study**|Shiao Li et.al.|[2612.10257](http://arxiv.org/abs/2612.10257)|null|
+|**2026-12-07**|**How Much of a Retrieval Gain Is Noise?**|Raghav Kachroo et.al.|[2612.10224](http://arxiv.org/abs/2612.10224)|null|
+|**2026-12-06**|**DiffOps: Efficiently Solving Diffusion Inverse Problems with Operator-Aware Optimization**|Hao Chen et.al.|[2612.10004](http://arxiv.org/abs/2612.10004)|null|
+|**2026-12-06**|**An Energy Efficient Reconfigurable Edge AI Engine for Autonomous Imaging Satellites**|Hitesh B et.al.|[2612.09430](http://arxiv.org/abs/2612.09430)|null|
+|**2026-12-06**|**Beyond People and Vehicles: Generalizable Video Re-Identification of Everyday Objects**|Susim Roy et.al.|[2612.09282](http://arxiv.org/abs/2612.09282)|null|
 |**2026-12-04**|**GeoStitch: One Geometry to Stitch Them All**|Yihua Li et.al.|[2612.07843](http://arxiv.org/abs/2612.07843)|null|
 |**2026-12-04**|**Sensing Downstream Uncertainty via Spectral-Adaptive Conformal Prediction**|Luis Marchante Arjona et.al.|[2612.07719](http://arxiv.org/abs/2612.07719)|null|
 |**2026-12-04**|**Where Displacement Evidence Survives: Photon-Limited Alignment in Few-Bit Quanta Video Restoration**|Samuel Shi Jie Then et.al.|[2612.07646](http://arxiv.org/abs/2612.07646)|null|
@@ -2658,6 +2684,7 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-05**|**Intrinsic-Dimension-Dependent Wasserstein Bounds for Denoising Diffusion Probabilistic Models**|Kazuma Hiro et.al.|[2612.08948](http://arxiv.org/abs/2612.08948)|null|
 |**2026-12-02**|**Diffusion on a Continuous Latent Space for Contextual Combinatorial Optimization**|Gilles Févry et.al.|[2612.03562](http://arxiv.org/abs/2612.03562)|null|
 |**2026-12-01**|**Inference-time noise as a control axis for frozen diffusion models**|Hamidreza Behjoo et.al.|[2612.01015](http://arxiv.org/abs/2612.01015)|null|
 |**2026-12-01**|**LiDAR Intensity Reconstruction with Limited Real Data: An Architecture Benchmark under Fixed-Epoch Training**|Christopher M. Coovrey et.al.|[2611.34724](http://arxiv.org/abs/2611.34724)|null|
