@@ -4,7 +4,7 @@
 [![Issues][issues-shield]][issues-url]
 
 # AIGC Acceleration for Video Generation
-### Automatically Updated on 2026.12.06
+### Automatically Updated on 2026.12.08
 Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, `Video Editing`, `Diffusion Models`, `Real-time Generation`, `Video Diffusion`, `Video Synthesis`, `Latent Diffusion`, `Video Generation Acceleration`
 
 > If you have any other keywords, please feel free to let us know :) 
@@ -29,6 +29,8 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-04**|**EIDORA: The Embedding Space Explorer for Collection Data**|Tillmann Ohm et.al.|[2612.07877](http://arxiv.org/abs/2612.07877)|null|
+|**2026-12-04**|**Beyond Pixels: Grounding Video World Models with State-Centric Information**|Alyx Liao et.al.|[2612.07837](http://arxiv.org/abs/2612.07837)|null|
 |**2026-12-03**|**AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression**|Yuchao Gu et.al.|[2612.05524](http://arxiv.org/abs/2612.05524)|null|
 |**2026-12-03**|**What to Cache for Consistent Autoregressive Video Generation**|Yishan Huang et.al.|[2612.04959](http://arxiv.org/abs/2612.04959)|null|
 |**2026-12-03**|**3AGameFactory-VFX: Recovering Executable Effect Trees from Text and Video**|Dongge Yu et.al.|[2612.03822](http://arxiv.org/abs/2612.03822)|null|
@@ -513,14 +515,28 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 |**2026-03-16**|**ViFeEdit: A Video-Free Tuner of Your Video Diffusion Transformer**|Ruonan Yu et.al.|[2603.15478](http://arxiv.org/abs/2603.15478)|null|
 |**2026-03-16**|**AnyCrowd: Instance-Isolated Identity-Pose Binding for Arbitrary Multi-Character Animation**|Zhenyu Xie et.al.|[2603.15415](http://arxiv.org/abs/2603.15415)|null|
 
-<p align=right>(<a href=#updated-on-20261206>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261208>back to top</a>)</p>
 
 ## Image-to-Video
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-04**|**GeoStitch: One Geometry to Stitch Them All**|Yihua Li et.al.|[2612.07843](http://arxiv.org/abs/2612.07843)|null|
+|**2026-12-04**|**Sensing Downstream Uncertainty via Spectral-Adaptive Conformal Prediction**|Luis Marchante Arjona et.al.|[2612.07719](http://arxiv.org/abs/2612.07719)|null|
+|**2026-12-04**|**Where Displacement Evidence Survives: Photon-Limited Alignment in Few-Bit Quanta Video Restoration**|Samuel Shi Jie Then et.al.|[2612.07646](http://arxiv.org/abs/2612.07646)|null|
+|**2026-12-04**|**Conferencing Tokens: Learning Compact Human Representations for Video Communication**|Jun Xu et.al.|[2612.07389](http://arxiv.org/abs/2612.07389)|null|
+|**2026-12-04**|**3D gaussian splatting in construction - fundamentals and applications**|Niels Bartels et.al.|[2612.07166](http://arxiv.org/abs/2612.07166)|null|
+|**2026-12-04**|**FlowSeed: Continuous-Time Contrast-Enhanced CT Synthesis via Organ-Aware Gaussian-Weighted Residual Splatting**|Zishuo Wan et.al.|[2612.07130](http://arxiv.org/abs/2612.07130)|null|
+|**2026-12-04**|**SMORE: Scene Modeling Regularization for Zero-Shot Video Restoration**|Yujin Ham et.al.|[2612.06916](http://arxiv.org/abs/2612.06916)|null|
+|**2026-12-04**|**The Hidden Gamma in SSIM: Contrasts and Contrast Thresholds behind a Pixel-Value Metric**|Yuriy Reznik et.al.|[2612.06758](http://arxiv.org/abs/2612.06758)|null|
+|**2026-12-04**|**Qu-LoRA: Discovering and Overcoming the Frozen-Adapter Bottleneck in LoRA-Based Continual Learning**|Weiwei Ma et.al.|[2612.06733](http://arxiv.org/abs/2612.06733)|null|
+|**2026-12-04**|**CT Reasoning with Fewer Visual Tokens through Adaptive 3D Inspection**|Zhipeng Tang et.al.|[2612.06672](http://arxiv.org/abs/2612.06672)|null|
+|**2026-12-04**|**Neural Parametric Connectome: An Anatomically Grounded Auto-Decoder for Diffusion MRI Signal**|James Yu et.al.|[2612.06669](http://arxiv.org/abs/2612.06669)|null|
+|**2026-12-04**|**Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning**|Andy Zeyi Liu et.al.|[2612.06223](http://arxiv.org/abs/2612.06223)|null|
+|**2026-12-03**|**SirenScene: Evaluating Video World Models in Emergency-Vehicle Scenarios**|Yang Chen et.al.|[2612.06567](http://arxiv.org/abs/2612.06567)|null|
+|**2026-12-03**|**CanvasDrift: Ultra-High-Resolution Generation with Few-Step Diffusion Models via Cross-Scale Self-Verification**|Yuyao Zhang et.al.|[2612.06508](http://arxiv.org/abs/2612.06508)|null|
+|**2026-12-03**|**Quantum machine learning for breast imaging: comparative benchmarks and resource estimates for amplitude encoding**|Rana Saad et.al.|[2612.06503](http://arxiv.org/abs/2612.06503)|null|
 |**2026-12-03**|**Agentic Geometric Perception**|Seokju Cho et.al.|[2612.06322](http://arxiv.org/abs/2612.06322)|null|
-|**2026-12-03**|**Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning**|Andy Zeyi Liu et.al.|[2612.06223](http://arxiv.org/abs/2612.06223)|null|
 |**2026-12-03**|**Foundation Model-Enhanced Reliability-Aware Hierarchical Multiple Instance Learning for Lung Ultrasound Diagnosis**|Jin Yang et.al.|[2612.06082](http://arxiv.org/abs/2612.06082)|null|
 |**2026-12-03**|**Diagnosing Classification Uncertainty of Hyperspectral Land-Cover Maps with Conformal Prediction and Spectral Unmixing**|Lina Jarboui et.al.|[2612.06068](http://arxiv.org/abs/2612.06068)|null|
 |**2026-12-03**|**Automated crystal orientation mapping by analytic azimuthal-harmonic correlation of sparse Bragg peak lists**|Shengbo You et.al.|[2612.06060](http://arxiv.org/abs/2612.06060)|null|
@@ -2597,7 +2613,7 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 |**2026-03-16**|**Faster Inference of Flow-Based Generative Models via Improved Data-Noise Coupling**|Aram Davtyan et.al.|[2603.15279](http://arxiv.org/abs/2603.15279)|null|
 |**2026-03-16**|**CATFormer: When Continual Learning Meets Spiking Transformers With Dynamic Thresholds**|Vaishnavi Nagabhushana et.al.|[2603.15184](http://arxiv.org/abs/2603.15184)|null|
 
-<p align=right>(<a href=#updated-on-20261206>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261208>back to top</a>)</p>
 
 ## Video Editing
 
@@ -2636,7 +2652,7 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 |**2026-02-24**|**PropFly: Learning to Propagate via On-the-Fly Supervision from Pre-trained Video Diffusion Models**|Wonyong Seo et.al.|[2602.20583](http://arxiv.org/abs/2602.20583)|null|
 |**2026-02-16**|**EditCtrl: Disentangled Local and Global Control for Real-Time Generative Video Editing**|Yehonathan Litman et.al.|[2602.15031](http://arxiv.org/abs/2602.15031)|null|
 
-<p align=right>(<a href=#updated-on-20261206>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261208>back to top</a>)</p>
 
 ## Diffusion Models
 
@@ -3015,7 +3031,7 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 |**2026-03-02**|**DiffusionXRay: A Diffusion and GAN-Based Approach for Enhancing Digitally Reconstructed Chest Radiographs**|Aryan Goyal et.al.|[2603.01686](http://arxiv.org/abs/2603.01686)|null|
 |**2026-02-11**|**From Circuits to Dynamics: Understanding and Stabilizing Failure in 3D Diffusion Transformers**|Maximilian Plattner et.al.|[2602.11130](http://arxiv.org/abs/2602.11130)|null|
 
-<p align=right>(<a href=#updated-on-20261206>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261208>back to top</a>)</p>
 
 ## Real-time Generation
 
@@ -3055,7 +3071,7 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 |**2026-03-09**|**WaDi: Weight Direction-aware Distillation for One-step Image Synthesis**|Lei Wang et.al.|[2603.08258](http://arxiv.org/abs/2603.08258)|null|
 |**2026-03-08**|**TDM-R1: Reinforcing Few-Step Diffusion Models with Non-Differentiable Reward**|Yihong Luo et.al.|[2603.07700](http://arxiv.org/abs/2603.07700)|null|
 
-<p align=right>(<a href=#updated-on-20261206>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261208>back to top</a>)</p>
 
 ## DiT Acceleration
 
@@ -3077,7 +3093,7 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 |**2025-08-26**|**Direction Informed Trees (DIT*): Optimal Path Planning via Direction Filter and Direction Cost Heuristic**|Liding Zhang et.al.|[2508.19168](http://arxiv.org/abs/2508.19168)|null|
 |**2025-05-16**|**Attend to Not Attended: Structure-then-Detail Token Merging for Post-training DiT Acceleration**|Haipeng Fang et.al.|[2505.11707](http://arxiv.org/abs/2505.11707)|null|
 
-<p align=right>(<a href=#updated-on-20261206>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261208>back to top</a>)</p>
 
 Notes: 
 

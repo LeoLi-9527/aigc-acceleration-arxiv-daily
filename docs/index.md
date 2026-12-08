@@ -8,7 +8,7 @@ layout: default
 [![Issues][issues-shield]][issues-url]
 
 # AIGC Acceleration for Video Generation
-### Automatically Updated on 2026.12.06
+### Automatically Updated on 2026.12.08
 Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, `Video Editing`, `Diffusion Models`, `Real-time Generation`, `Video Diffusion`, `Video Synthesis`, `Latent Diffusion`, `Video Generation Acceleration`
 
 > If you have any other keywords, please feel free to let us know :) 
@@ -21,6 +21,8 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-04**|**EIDORA: The Embedding Space Explorer for Collection Data**|Tillmann Ohm et.al.|[2612.07877](http://arxiv.org/abs/2612.07877)|null|
+|**2026-12-04**|**Beyond Pixels: Grounding Video World Models with State-Centric Information**|Alyx Liao et.al.|[2612.07837](http://arxiv.org/abs/2612.07837)|null|
 |**2026-12-03**|**AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression**|Yuchao Gu et.al.|[2612.05524](http://arxiv.org/abs/2612.05524)|null|
 |**2026-12-03**|**What to Cache for Consistent Autoregressive Video Generation**|Yishan Huang et.al.|[2612.04959](http://arxiv.org/abs/2612.04959)|null|
 |**2026-12-03**|**3AGameFactory-VFX: Recovering Executable Effect Trees from Text and Video**|Dongge Yu et.al.|[2612.03822](http://arxiv.org/abs/2612.03822)|null|
@@ -509,8 +511,22 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-04**|**GeoStitch: One Geometry to Stitch Them All**|Yihua Li et.al.|[2612.07843](http://arxiv.org/abs/2612.07843)|null|
+|**2026-12-04**|**Sensing Downstream Uncertainty via Spectral-Adaptive Conformal Prediction**|Luis Marchante Arjona et.al.|[2612.07719](http://arxiv.org/abs/2612.07719)|null|
+|**2026-12-04**|**Where Displacement Evidence Survives: Photon-Limited Alignment in Few-Bit Quanta Video Restoration**|Samuel Shi Jie Then et.al.|[2612.07646](http://arxiv.org/abs/2612.07646)|null|
+|**2026-12-04**|**Conferencing Tokens: Learning Compact Human Representations for Video Communication**|Jun Xu et.al.|[2612.07389](http://arxiv.org/abs/2612.07389)|null|
+|**2026-12-04**|**3D gaussian splatting in construction - fundamentals and applications**|Niels Bartels et.al.|[2612.07166](http://arxiv.org/abs/2612.07166)|null|
+|**2026-12-04**|**FlowSeed: Continuous-Time Contrast-Enhanced CT Synthesis via Organ-Aware Gaussian-Weighted Residual Splatting**|Zishuo Wan et.al.|[2612.07130](http://arxiv.org/abs/2612.07130)|null|
+|**2026-12-04**|**SMORE: Scene Modeling Regularization for Zero-Shot Video Restoration**|Yujin Ham et.al.|[2612.06916](http://arxiv.org/abs/2612.06916)|null|
+|**2026-12-04**|**The Hidden Gamma in SSIM: Contrasts and Contrast Thresholds behind a Pixel-Value Metric**|Yuriy Reznik et.al.|[2612.06758](http://arxiv.org/abs/2612.06758)|null|
+|**2026-12-04**|**Qu-LoRA: Discovering and Overcoming the Frozen-Adapter Bottleneck in LoRA-Based Continual Learning**|Weiwei Ma et.al.|[2612.06733](http://arxiv.org/abs/2612.06733)|null|
+|**2026-12-04**|**CT Reasoning with Fewer Visual Tokens through Adaptive 3D Inspection**|Zhipeng Tang et.al.|[2612.06672](http://arxiv.org/abs/2612.06672)|null|
+|**2026-12-04**|**Neural Parametric Connectome: An Anatomically Grounded Auto-Decoder for Diffusion MRI Signal**|James Yu et.al.|[2612.06669](http://arxiv.org/abs/2612.06669)|null|
+|**2026-12-04**|**Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning**|Andy Zeyi Liu et.al.|[2612.06223](http://arxiv.org/abs/2612.06223)|null|
+|**2026-12-03**|**SirenScene: Evaluating Video World Models in Emergency-Vehicle Scenarios**|Yang Chen et.al.|[2612.06567](http://arxiv.org/abs/2612.06567)|null|
+|**2026-12-03**|**CanvasDrift: Ultra-High-Resolution Generation with Few-Step Diffusion Models via Cross-Scale Self-Verification**|Yuyao Zhang et.al.|[2612.06508](http://arxiv.org/abs/2612.06508)|null|
+|**2026-12-03**|**Quantum machine learning for breast imaging: comparative benchmarks and resource estimates for amplitude encoding**|Rana Saad et.al.|[2612.06503](http://arxiv.org/abs/2612.06503)|null|
 |**2026-12-03**|**Agentic Geometric Perception**|Seokju Cho et.al.|[2612.06322](http://arxiv.org/abs/2612.06322)|null|
-|**2026-12-03**|**Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning**|Andy Zeyi Liu et.al.|[2612.06223](http://arxiv.org/abs/2612.06223)|null|
 |**2026-12-03**|**Foundation Model-Enhanced Reliability-Aware Hierarchical Multiple Instance Learning for Lung Ultrasound Diagnosis**|Jin Yang et.al.|[2612.06082](http://arxiv.org/abs/2612.06082)|null|
 |**2026-12-03**|**Diagnosing Classification Uncertainty of Hyperspectral Land-Cover Maps with Conformal Prediction and Spectral Unmixing**|Lina Jarboui et.al.|[2612.06068](http://arxiv.org/abs/2612.06068)|null|
 |**2026-12-03**|**Automated crystal orientation mapping by analytic azimuthal-harmonic correlation of sparse Bragg peak lists**|Shengbo You et.al.|[2612.06060](http://arxiv.org/abs/2612.06060)|null|
