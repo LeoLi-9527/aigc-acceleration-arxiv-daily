@@ -8,7 +8,7 @@ layout: default
 [![Issues][issues-shield]][issues-url]
 
 # AIGC Acceleration for Video Generation
-### Automatically Updated on 2026.12.08
+### Automatically Updated on 2026.12.11
 Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, `Video Editing`, `Diffusion Models`, `Real-time Generation`, `Video Diffusion`, `Video Synthesis`, `Latent Diffusion`, `Video Generation Acceleration`
 
 > If you have any other keywords, please feel free to let us know :) 
@@ -21,6 +21,11 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-10**|**Agentic Video Motion Editing with Point Tracks**|Cheng-De Fan et.al.|[2612.17336](http://arxiv.org/abs/2612.17336)|null|
+|**2026-12-09**|**Exposing the Provenance-as-Falsity Shortcut in Fake News Video Detection via Claim-Preserving T2V Regeneration**|Yifeng Luo et.al.|[2612.14816](http://arxiv.org/abs/2612.14816)|null|
+|**2026-12-09**|**Rig Attention: Training-Free Multi-Camera Video Generation**|Or Greenberg et.al.|[2612.14551](http://arxiv.org/abs/2612.14551)|null|
+|**2026-12-08**|**Sparsity for Streaming: Towards Real-Time Video Editing on Minimax-H3**|Zhonghao Dai et.al.|[2612.13358](http://arxiv.org/abs/2612.13358)|null|
+|**2026-12-08**|**Evaluating and Optimizing Scene Constraints in Video Generation**|Wenhao Che et.al.|[2612.13012](http://arxiv.org/abs/2612.13012)|null|
 |**2026-12-07**|**LynnReal-Omni 2.0: Scaling Agentic Multimodal Video Models with a Director LLM for 1080p Film Production and World Interaction**|Xiaofeng Mao et.al.|[2612.11071](http://arxiv.org/abs/2612.11071)|null|
 |**2026-12-07**|**Noise Forcing: Noise-Aware Teacher Supervision for Few-Step Visual Generation**|Yijing Cui et.al.|[2612.10879](http://arxiv.org/abs/2612.10879)|null|
 |**2026-12-07**|**Temporally Rotated Contrast Guidance for Text-to-Video Diffusion Models**|Dongze Wu et.al.|[2612.10182](http://arxiv.org/abs/2612.10182)|null|
@@ -517,6 +522,26 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-10**|**MAGE: Metric Agentic Geometry Estimation using Accidental Rulers**|Guangzhao He et.al.|[2612.17342](http://arxiv.org/abs/2612.17342)|null|
+|**2026-12-10**|**Do Generators Think in Pixels? Locating Reasoning in Image and Video Generators**|Qianqi Yan et.al.|[2612.17285](http://arxiv.org/abs/2612.17285)|null|
+|**2026-12-10**|**Fast and Memory-Efficient Optimization of Implicit Neural Representations for 3D CT Reconstruction with Voxel-Based Projectors**|Mahrokh Najaf et.al.|[2612.17075](http://arxiv.org/abs/2612.17075)|null|
+|**2026-12-10**|**Investigating the Usage of Auxiliary Information for Video Frame Reconstruction with Diffusion Models**|Stelio Bompai et.al.|[2612.16924](http://arxiv.org/abs/2612.16924)|null|
+|**2026-12-10**|**Self-Rendered Conditioning: Video Diffusion Models Predict the Depth to Control Their Own Camera**|Ahmed Bourouis et.al.|[2612.16863](http://arxiv.org/abs/2612.16863)|null|
+|**2026-12-10**|**Mitigating Feature Suppression in JEPA through Temporal Discrimination and Difficulty Prediction**|Adarsh Kappiyath et.al.|[2612.16728](http://arxiv.org/abs/2612.16728)|null|
+|**2026-12-10**|**Training-Free Agent-Object Interaction Video Generation via Target Grounding and Frequency-Selective Guidance**|Jaehyun Lee et.al.|[2612.16660](http://arxiv.org/abs/2612.16660)|null|
+|**2026-12-10**|**HetNanoSAM2: Foundation Model-Based Nanoparticle Segmentation and Tracking for Nanomanufacturing**|Yupei Shu et.al.|[2612.16492](http://arxiv.org/abs/2612.16492)|null|
+|**2026-12-10**|**OmniSG: Omni-modal Scene Graph Parser**|Yue Zhang et.al.|[2612.16466](http://arxiv.org/abs/2612.16466)|null|
+|**2026-12-10**|**Generation Has Its Place: Coordinating Regional Refinement and Generation for Scalable Video Streaming**|Zehao Cao et.al.|[2612.16412](http://arxiv.org/abs/2612.16412)|null|
+|**2026-12-10**|**WorldWithin: Native 3D Scene Generation in World Space with Video Diffusion Priors**|Zeyi Zheng et.al.|[2612.16406](http://arxiv.org/abs/2612.16406)|null|
+|**2026-12-10**|**Retrieving Surgical Experience: Video Foundation Models for Similar-Case Robotic Surgical Assistance**|Edoardo Fazzari et.al.|[2612.16177](http://arxiv.org/abs/2612.16177)|null|
+|**2026-12-10**|**AudioMixdown: Specialize with Multi-Reward RL, Then Distill into One Video-to-Audio Generative Model**|Sichen Zhu et.al.|[2612.16135](http://arxiv.org/abs/2612.16135)|null|
+|**2026-12-10**|**ShotFix: Agentic Tree Search for Multi-Shot Video Generation**|Hyomin Kim et.al.|[2612.16083](http://arxiv.org/abs/2612.16083)|null|
+|**2026-12-10**|**VISTA: Variance-Stabilized Test-Time Adaptation for Real-World Raw Image Denoising**|Mila Xu et.al.|[2612.16073](http://arxiv.org/abs/2612.16073)|null|
+|**2026-12-10**|**CultureSim: Diverse Cultural Visual Generation via Perspective Simulation**|Tianci Wu et.al.|[2612.16032](http://arxiv.org/abs/2612.16032)|null|
+|**2026-12-10**|**Looking Outside the Box: Leveraging Context for Generative Super-Resolution**|Asvin Kumar Venkataramanan et.al.|[2612.15991](http://arxiv.org/abs/2612.15991)|null|
+|**2026-12-09**|**Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation**|Zekai Zhang et.al.|[2612.15631](http://arxiv.org/abs/2612.15631)|null|
+|**2026-12-09**|**Three-Dimensional High-Sensitivity Ultrasound Microvascular Imaging for Assessment of Finger-Joint Synovitis in Suspected Inflammatory Arthritis**|Lijie Huang et.al.|[2612.15261](http://arxiv.org/abs/2612.15261)|null|
+|**2026-12-09**|**Pylon: Exploiting Video Codec Structure for Efficient Agentic Video Analytics**|Wenyan Chen et.al.|[2612.14823](http://arxiv.org/abs/2612.14823)|null|
 |**2026-12-07**|**Fantastic Tokens and Where to Edit Them: Fast, Faithful Editing with Sparse Edit Maps**|Chih-Hao Lin et.al.|[2612.11698](http://arxiv.org/abs/2612.11698)|null|
 |**2026-12-07**|**WorldBind: Explicit Correspondence Makes 4D Composition Easy**|Jiahan Zhang et.al.|[2612.11686](http://arxiv.org/abs/2612.11686)|null|
 |**2026-12-07**|**Short Hops, Long Plans: Training-Free Long-Horizon Planning with JEPA World Models**|Tal Oved et.al.|[2612.11606](http://arxiv.org/abs/2612.11606)|null|
@@ -2670,12 +2695,13 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-10**|**Spectral Bias in Diffusion Models for 2-D Turbulence: A Signal-to-Noise Analysis of High-Wavenumber Reconstruction**|Leonard Lupin-Jimenez et.al.|[2612.16505](http://arxiv.org/abs/2612.16505)|null|
+|**2026-12-10**|**A Theoretical Perspective on Denoising Diffusion Probabilistic Models: The Denoising Process as an Exact Reverse-Time Diffusion**|Yuanqiu Mo et.al.|[2611.39256](http://arxiv.org/abs/2611.39256)|null|
 |**2026-12-05**|**Intrinsic-Dimension-Dependent Wasserstein Bounds for Denoising Diffusion Probabilistic Models**|Kazuma Hiro et.al.|[2612.08948](http://arxiv.org/abs/2612.08948)|null|
 |**2026-12-02**|**Diffusion on a Continuous Latent Space for Contextual Combinatorial Optimization**|Gilles Févry et.al.|[2612.03562](http://arxiv.org/abs/2612.03562)|null|
 |**2026-12-01**|**Inference-time noise as a control axis for frozen diffusion models**|Hamidreza Behjoo et.al.|[2612.01015](http://arxiv.org/abs/2612.01015)|null|
 |**2026-12-01**|**LiDAR Intensity Reconstruction with Limited Real Data: An Architecture Benchmark under Fixed-Epoch Training**|Christopher M. Coovrey et.al.|[2611.34724](http://arxiv.org/abs/2611.34724)|null|
 |**2026-11-30**|**FlowStride: Few-Step Flow Matching Policies for Distilling Multi-Gait Humanoid Locomotion**|Savio Williams et.al.|[2611.41600](http://arxiv.org/abs/2611.41600)|null|
-|**2026-11-29**|**A Theoretical Perspective on DDPM: The Denoising Process as an Exact Reverse-Time Diffusion**|Yuanqiu Mo et.al.|[2611.39256](http://arxiv.org/abs/2611.39256)|null|
 |**2026-11-26**|**Weakly Conditioned Diffusion Model Augmentation for Prostate Segmentation**|Chibike Ugbam et.al.|[2611.34230](http://arxiv.org/abs/2611.34230)|null|
 |**2026-11-25**|**Physics-Guided Generative Modelling of Oxy-Combustion Flame Images: From Conditional LSGANs to Denoising Diffusion Models**|Imane Er-rabhi et.al.|[2611.34568](http://arxiv.org/abs/2611.34568)|null|
 |**2026-11-23**|**Flood forecasting using a physics-guided conditional denoising diffusion probabilistic model**|Omar Sallam et.al.|[2611.31212](http://arxiv.org/abs/2611.31212)|null|
