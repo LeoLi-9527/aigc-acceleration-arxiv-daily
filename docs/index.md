@@ -8,7 +8,7 @@ layout: default
 [![Issues][issues-shield]][issues-url]
 
 # AIGC Acceleration for Video Generation
-### Automatically Updated on 2026.12.13
+### Automatically Updated on 2026.12.14
 Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, `Video Editing`, `Diffusion Models`, `Real-time Generation`, `Video Diffusion`, `Video Synthesis`, `Latent Diffusion`, `Video Generation Acceleration`
 
 > If you have any other keywords, please feel free to let us know :) 
@@ -21,8 +21,9 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-11**|**ArchaeoRestore: 3D Archaeological Restoration via Text-Guided Video Generation**|Yiming Du et.al.|[2612.18421](http://arxiv.org/abs/2612.18421)|null|
+|**2026-12-11**|**Exposing the Provenance-as-Falsity Shortcut in Fake News Video Detection via Claim-Preserving T2V Regeneration**|Yifeng Luo et.al.|[2612.14816](http://arxiv.org/abs/2612.14816)|null|
 |**2026-12-10**|**Agentic Video Motion Editing with Point Tracks**|Cheng-De Fan et.al.|[2612.17336](http://arxiv.org/abs/2612.17336)|null|
-|**2026-12-09**|**Exposing the Provenance-as-Falsity Shortcut in Fake News Video Detection via Claim-Preserving T2V Regeneration**|Yifeng Luo et.al.|[2612.14816](http://arxiv.org/abs/2612.14816)|null|
 |**2026-12-09**|**Rig Attention: Training-Free Multi-Camera Video Generation**|Or Greenberg et.al.|[2612.14551](http://arxiv.org/abs/2612.14551)|null|
 |**2026-12-08**|**Sparsity for Streaming: Towards Real-Time Video Editing on Minimax-H3**|Zhonghao Dai et.al.|[2612.13358](http://arxiv.org/abs/2612.13358)|null|
 |**2026-12-08**|**Evaluating and Optimizing Scene Constraints in Video Generation**|Wenhao Che et.al.|[2612.13012](http://arxiv.org/abs/2612.13012)|null|
@@ -522,6 +523,13 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-11**|**TAMCAR-Morph: A Temporal-Context-Aware Mamba-Based Framework for Deformable Cardiac MRI Registration**|Milad Saberian et.al.|[2612.18170](http://arxiv.org/abs/2612.18170)|null|
+|**2026-12-11**|**NEST: A Large-Scale Benchmark for Predicting fMRI in Native Anatomy from EEG and Structural MRI**|Thomas Cong et.al.|[2612.18127](http://arxiv.org/abs/2612.18127)|null|
+|**2026-12-11**|**Training-Free Exact-Budget Haar-Guided Allocation with Graph Conditioning for Two-Stage Image Compressive Sensing**|Jin Zhang et.al.|[2612.17928](http://arxiv.org/abs/2612.17928)|null|
+|**2026-12-10**|**Geometry-Agnostic Atom Segmentation with Blob-Net**|Austin C. Houston et.al.|[2612.17515](http://arxiv.org/abs/2612.17515)|null|
+|**2026-12-10**|**Detecting Lymph Node Metastasis in Micro-CT: Radiomic vs. Foundation-model Representations**|Garance Haefliger et.al.|[2612.17503](http://arxiv.org/abs/2612.17503)|null|
+|**2026-12-10**|**From Image Entropy Minimization to Projection Fidelity: Coarse-to-Fine Geometric Self-Calibration for CBCT**|Tong Lin et.al.|[2612.17502](http://arxiv.org/abs/2612.17502)|null|
+|**2026-12-10**|**CaLM: A Couinaud-aware Liver Model via Global-Regional Factorization and Multi-Landmark Perihepatic Control**|Duojie Chen et.al.|[2612.17501](http://arxiv.org/abs/2612.17501)|null|
 |**2026-12-10**|**MAGE: Metric Agentic Geometry Estimation using Accidental Rulers**|Guangzhao He et.al.|[2612.17342](http://arxiv.org/abs/2612.17342)|null|
 |**2026-12-10**|**Do Generators Think in Pixels? Locating Reasoning in Image and Video Generators**|Qianqi Yan et.al.|[2612.17285](http://arxiv.org/abs/2612.17285)|null|
 |**2026-12-10**|**Fast and Memory-Efficient Optimization of Implicit Neural Representations for 3D CT Reconstruction with Voxel-Based Projectors**|Mahrokh Najaf et.al.|[2612.17075](http://arxiv.org/abs/2612.17075)|null|
