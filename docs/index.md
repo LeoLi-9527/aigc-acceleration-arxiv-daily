@@ -8,7 +8,7 @@ layout: default
 [![Issues][issues-shield]][issues-url]
 
 # AIGC Acceleration for Video Generation
-### Automatically Updated on 2026.12.14
+### Automatically Updated on 2026.12.15
 Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, `Video Editing`, `Diffusion Models`, `Real-time Generation`, `Video Diffusion`, `Video Synthesis`, `Latent Diffusion`, `Video Generation Acceleration`
 
 > If you have any other keywords, please feel free to let us know :) 
@@ -21,6 +21,8 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-14**|**DecepTIV: A Large-Scale Benchmark for Robust Detection of T2V and I2V Synthetic Videos**|Sotirios Stamnas et.al.|[2612.22041](http://arxiv.org/abs/2612.22041)|null|
+|**2026-12-12**|**LatentCycle: Multi-Step Correspondence Guidance for Coherent Video Generation**|Silpa Vadakkeeveetil Sreelatha et.al.|[2612.19919](http://arxiv.org/abs/2612.19919)|null|
 |**2026-12-11**|**ArchaeoRestore: 3D Archaeological Restoration via Text-Guided Video Generation**|Yiming Du et.al.|[2612.18421](http://arxiv.org/abs/2612.18421)|null|
 |**2026-12-11**|**Exposing the Provenance-as-Falsity Shortcut in Fake News Video Detection via Claim-Preserving T2V Regeneration**|Yifeng Luo et.al.|[2612.14816](http://arxiv.org/abs/2612.14816)|null|
 |**2026-12-10**|**Agentic Video Motion Editing with Point Tracks**|Cheng-De Fan et.al.|[2612.17336](http://arxiv.org/abs/2612.17336)|null|
@@ -523,6 +525,26 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-14**|**FiberField: Adaptive information theory-guided neural fields for white matter microstructure**|Adam M. Saunders et.al.|[2612.22923](http://arxiv.org/abs/2612.22923)|null|
+|**2026-12-14**|**TorchTomo: Differentiable Scan Geometry for CT Self-Calibration and Motion Recovery**|Mehmet Ozan Unal et.al.|[2612.22915](http://arxiv.org/abs/2612.22915)|null|
+|**2026-12-14**|**SliderField: Fast Dense Sliders via Gaussian Random Fields**|Yu Duan et.al.|[2612.22682](http://arxiv.org/abs/2612.22682)|null|
+|**2026-12-14**|**HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds**|Hao Ai et.al.|[2612.22396](http://arxiv.org/abs/2612.22396)|null|
+|**2026-12-14**|**Assessing Distributional Neural Networks for Uncertainty-Aware Diffusion MRI Parameter Estimation**|Nicola Casali et.al.|[2612.22380](http://arxiv.org/abs/2612.22380)|null|
+|**2026-12-14**|**Parameter-Efficient Adaptation of SAM-3 for Renal Tubule Segmentation: Cross-Species Generalization and Instance-Level Comparison with nnU-Net**|Aryo Zare et.al.|[2612.22134](http://arxiv.org/abs/2612.22134)|null|
+|**2026-12-14**|**Onboard Georeferencing on a CubeSat: In-Orbit Demonstration Enabling Location-Aware Data Reduction**|Corrado Chiatante et.al.|[2612.22104](http://arxiv.org/abs/2612.22104)|null|
+|**2026-12-14**|**SumDiff: Sum-of-Costs Guided Diffusion for Collision-Free Motion Planning**|Aysu Aylin Kaplan et.al.|[2612.22048](http://arxiv.org/abs/2612.22048)|null|
+|**2026-12-14**|**DecepTIV: A Large-Scale Benchmark for Robust Detection of T2V and I2V Synthetic Videos**|Sotirios Stamnas et.al.|[2612.22041](http://arxiv.org/abs/2612.22041)|null|
+|**2026-12-14**|**Two-Dimensional versus Three-Dimensional U-Net for Ischemic Stroke Lesion Segmentation: Effects of Diffusion Input and Lesion Size**|Abiola Mayokun Aderoju et.al.|[2612.21963](http://arxiv.org/abs/2612.21963)|null|
+|**2026-12-14**|**Denoising Strategies for Acousto-Electric Imaging: Benchmarking Statistical Model and Deep Learning Methods**|Baiqian Qi et.al.|[2612.21952](http://arxiv.org/abs/2612.21952)|null|
+|**2026-12-14**|**RACE: Refresh-Anchored Cache for Diffusion Acceleration**|Yu He et.al.|[2612.21869](http://arxiv.org/abs/2612.21869)|null|
+|**2026-12-14**|**Many Views, but When? Fusing Echocardiography Views During or After Pretraining**|Simon Böhi et.al.|[2612.21841](http://arxiv.org/abs/2612.21841)|null|
+|**2026-12-14**|**GSIP-QA: Gaussian Structural Information Perception for No-Reference 3D Gaussian Splatting Quality Assessment**|Ruijie Sun et.al.|[2612.21627](http://arxiv.org/abs/2612.21627)|null|
+|**2026-12-13**|**Thermal-time-aligned GeoAI for season-long branched broomrape risk mapping in processing tomato using Sentinel-2 time series**|Mohammadreza Narimani et.al.|[2612.21239](http://arxiv.org/abs/2612.21239)|null|
+|**2026-12-13**|**StereoHOI: Metric 3D Hand-Object Interaction Recovery from Egocentric Stereo Videos**|Qiwei Wang et.al.|[2612.21135](http://arxiv.org/abs/2612.21135)|null|
+|**2026-12-13**|**GeoReact: Learning and Evaluating Geometry-Conditioned Physical Video Continuation**|Ya Gao et.al.|[2612.20925](http://arxiv.org/abs/2612.20925)|null|
+|**2026-12-13**|**RestoreAnyone: Reference-Guided Face Video Restoration with Zero-Shot Identity Adaptation**|Ziyan Chen et.al.|[2612.20866](http://arxiv.org/abs/2612.20866)|null|
+|**2026-12-13**|**Medical Phantom Discrimination with Hyperspectral Imaging**|Carolina Blanch-Perez-del-Notario et.al.|[2612.20664](http://arxiv.org/abs/2612.20664)|null|
+|**2026-12-12**|**Waifu2D: We Animate Illustrations For You**|Hanke Chen et.al.|[2612.20310](http://arxiv.org/abs/2612.20310)|null|
 |**2026-12-11**|**TAMCAR-Morph: A Temporal-Context-Aware Mamba-Based Framework for Deformable Cardiac MRI Registration**|Milad Saberian et.al.|[2612.18170](http://arxiv.org/abs/2612.18170)|null|
 |**2026-12-11**|**NEST: A Large-Scale Benchmark for Predicting fMRI in Native Anatomy from EEG and Structural MRI**|Thomas Cong et.al.|[2612.18127](http://arxiv.org/abs/2612.18127)|null|
 |**2026-12-11**|**Training-Free Exact-Budget Haar-Guided Allocation with Graph Conditioning for Two-Stage Image Compressive Sensing**|Jin Zhang et.al.|[2612.17928](http://arxiv.org/abs/2612.17928)|null|
