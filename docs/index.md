@@ -8,7 +8,7 @@ layout: default
 [![Issues][issues-shield]][issues-url]
 
 # AIGC Acceleration for Video Generation
-### Automatically Updated on 2026.12.16
+### Automatically Updated on 2026.12.17
 Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, `Video Editing`, `Diffusion Models`, `Real-time Generation`, `Video Diffusion`, `Video Synthesis`, `Latent Diffusion`, `Video Generation Acceleration`
 
 > If you have any other keywords, please feel free to let us know :) 
@@ -21,6 +21,10 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-16**|**Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation**|Chao Liu et.al.|[2612.27215](http://arxiv.org/abs/2612.27215)|null|
+|**2026-12-16**|**Timing Is Not Enough: Mitigating Concurrent Action Omission in Video Generation**|Chaewon Park et.al.|[2612.26978](http://arxiv.org/abs/2612.26978)|null|
+|**2026-12-16**|**Cameras Inside My Heads: In-Head Ray Encoding for Video Diffusion Transformers**|Samuel Rota Bulò et.al.|[2612.26568](http://arxiv.org/abs/2612.26568)|null|
+|**2026-12-16**|**Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation**|Lionel Deng et.al.|[2612.25958](http://arxiv.org/abs/2612.25958)|null|
 |**2026-12-14**|**DecepTIV: A Large-Scale Benchmark for Robust Detection of T2V and I2V Synthetic Videos**|Sotirios Stamnas et.al.|[2612.22041](http://arxiv.org/abs/2612.22041)|null|
 |**2026-12-12**|**LatentCycle: Multi-Step Correspondence Guidance for Coherent Video Generation**|Silpa Vadakkeeveetil Sreelatha et.al.|[2612.19919](http://arxiv.org/abs/2612.19919)|null|
 |**2026-12-11**|**ArchaeoRestore: 3D Archaeological Restoration via Text-Guided Video Generation**|Yiming Du et.al.|[2612.18421](http://arxiv.org/abs/2612.18421)|null|
@@ -525,6 +529,26 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-16**|**Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis**|Shilong Zhang et.al.|[2612.27231](http://arxiv.org/abs/2612.27231)|null|
+|**2026-12-16**|**Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation**|Chao Liu et.al.|[2612.27215](http://arxiv.org/abs/2612.27215)|null|
+|**2026-12-16**|**Fast 4D Image Registration with Time-Conditioned Implicit Neural Representations**|Davis Marc Vigneault et.al.|[2612.27099](http://arxiv.org/abs/2612.27099)|null|
+|**2026-12-16**|**Segmenting What Isn't There: Local Evidence Gating for Absent-Target Hallucination in Medical Segmentation**|Tina Khezresmaeilzadeh et.al.|[2612.27097](http://arxiv.org/abs/2612.27097)|null|
+|**2026-12-16**|**CLOUPE: Contrast- and Acceleration-Conditioned Sampling and Reconstruction for Accelerated MRI**|Ilias I. Giannakopoulos et.al.|[2612.26912](http://arxiv.org/abs/2612.26912)|null|
+|**2026-12-16**|**Comparing Blind Restoration and Image-to-Video Generation for Identity Verification under Face Degradation**|Yen Nguyen Thi et.al.|[2612.26883](http://arxiv.org/abs/2612.26883)|null|
+|**2026-12-16**|**Towards a medical world model: architecture, roadmap and endgame**|Xiaofan Zhang et.al.|[2612.26808](http://arxiv.org/abs/2612.26808)|null|
+|**2026-12-16**|**Cameras Inside My Heads: In-Head Ray Encoding for Video Diffusion Transformers**|Samuel Rota Bulò et.al.|[2612.26568](http://arxiv.org/abs/2612.26568)|null|
+|**2026-12-16**|**RASplat: Reliability-Aware Gaussian Splatting for Generalizable Human Novel View Synthesis**|Tao Wang et.al.|[2612.26485](http://arxiv.org/abs/2612.26485)|null|
+|**2026-12-16**|**CardioQuery: A query-driven cardiovascular foundation model unifying waveform prediction and representation transfer**|Bo Cui et.al.|[2612.26470](http://arxiv.org/abs/2612.26470)|null|
+|**2026-12-16**|**Projection-domain splatting for accelerating few-spoke radial MRI reconstruction**|Michael Ferraro et.al.|[2612.26326](http://arxiv.org/abs/2612.26326)|null|
+|**2026-12-16**|**Cross-Population Transfer of Foundation Models for Breast Density Classification**|Shahd Soliman et.al.|[2612.26307](http://arxiv.org/abs/2612.26307)|null|
+|**2026-12-16**|**V-PVA: Task-Aligned Vascular Conditioning for Vessel-Specific Intracranial Aneurysm Segmentation**|Yunho Choe et.al.|[2612.26183](http://arxiv.org/abs/2612.26183)|null|
+|**2026-12-16**|**Fairness of Deep Learning Models Across Breast Density Groups in Mammography**|Yalda Zafari et.al.|[2612.26175](http://arxiv.org/abs/2612.26175)|null|
+|**2026-12-16**|**Iteration- and Coordinate-Adaptive Feature Modulation for Zero-Shot Self-Supervised Accelerated MRI Reconstruction**|Namgyu Han et.al.|[2612.26168](http://arxiv.org/abs/2612.26168)|null|
+|**2026-12-16**|**Slice-aware topological priors for myocardium segmentation in cardiac MRI: a base-to-apex evaluation**|Eyüp Yalçınkaya et.al.|[2612.26101](http://arxiv.org/abs/2612.26101)|null|
+|**2026-12-16**|**Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation**|Lionel Deng et.al.|[2612.25958](http://arxiv.org/abs/2612.25958)|null|
+|**2026-12-16**|**SNAP-BBDM: Surface-Guided Native-Resolution Anchored Patching for Brownian Bridge OCT-to-OCTA Translation**|Ramisa Farha et.al.|[2612.25921](http://arxiv.org/abs/2612.25921)|null|
+|**2026-12-16**|**Difference-Guided Gating Method for High-Fidelity Fetal Heart Ultrasound Object Detection**|Wenda Qi et.al.|[2612.25908](http://arxiv.org/abs/2612.25908)|null|
+|**2026-12-16**|**RAPID: Efficient RAW Noise Synthesis via Physics-Initialized Dynamics for Low-Light Denoising**|Kaifeng Pang et.al.|[2612.25853](http://arxiv.org/abs/2612.25853)|null|
 |**2026-12-15**|**Dynamic Modeling of Lettuce Growth Responses to Time-Varying Light Inputs: A Nonlinear State-Space Approach**|Sajad Ahmadi et.al.|[2612.25062](http://arxiv.org/abs/2612.25062)|null|
 |**2026-12-15**|**A foundation model of visual brain activity across modalities and species**|Dongyang Li et.al.|[2612.24909](http://arxiv.org/abs/2612.24909)|null|
 |**2026-12-15**|**MELT: Unifying Light, Mechanics, and Heat for Realistic Visual Simulation from and over Images**|Qianfan Shen et.al.|[2612.24867](http://arxiv.org/abs/2612.24867)|null|
@@ -2741,6 +2765,7 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-16**|**Draft the Gap: Faster Diffusion Sampling by Predicting the Response to Noise**|Bowen Xiong et.al.|[2612.26392](http://arxiv.org/abs/2612.26392)|null|
 |**2026-12-15**|**IG-FM: Imputation-Guided Flow Matching for Multivariate Time-Series Generation**|Ling Cheng et.al.|[2612.23917](http://arxiv.org/abs/2612.23917)|null|
 |**2026-12-10**|**Spectral Bias in Diffusion Models for 2-D Turbulence: A Signal-to-Noise Analysis of High-Wavenumber Reconstruction**|Leonard Lupin-Jimenez et.al.|[2612.16505](http://arxiv.org/abs/2612.16505)|null|
 |**2026-12-10**|**A Theoretical Perspective on Denoising Diffusion Probabilistic Models: The Denoising Process as an Exact Reverse-Time Diffusion**|Yuanqiu Mo et.al.|[2611.39256](http://arxiv.org/abs/2611.39256)|null|
