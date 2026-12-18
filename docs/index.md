@@ -8,7 +8,7 @@ layout: default
 [![Issues][issues-shield]][issues-url]
 
 # AIGC Acceleration for Video Generation
-### Automatically Updated on 2026.12.17
+### Automatically Updated on 2026.12.18
 Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, `Video Editing`, `Diffusion Models`, `Real-time Generation`, `Video Diffusion`, `Video Synthesis`, `Latent Diffusion`, `Video Generation Acceleration`
 
 > If you have any other keywords, please feel free to let us know :) 
@@ -21,6 +21,7 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-17**|**StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching**|Israel Ben David et.al.|[2612.29130](http://arxiv.org/abs/2612.29130)|null|
 |**2026-12-16**|**Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation**|Chao Liu et.al.|[2612.27215](http://arxiv.org/abs/2612.27215)|null|
 |**2026-12-16**|**Timing Is Not Enough: Mitigating Concurrent Action Omission in Video Generation**|Chaewon Park et.al.|[2612.26978](http://arxiv.org/abs/2612.26978)|null|
 |**2026-12-16**|**Cameras Inside My Heads: In-Head Ray Encoding for Video Diffusion Transformers**|Samuel Rota Bulò et.al.|[2612.26568](http://arxiv.org/abs/2612.26568)|null|
@@ -529,6 +530,26 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-17**|**A Fisher Information Bound for Retrospective Motion Correction and Reconstruction in MRI**|Alexandra G. Roberts et.al.|[2612.29145](http://arxiv.org/abs/2612.29145)|null|
+|**2026-12-17**|**UX-JEPA: Dense Features and World Modeling for Variable-Rate User Web Sessions**|Nicholas Waltz et.al.|[2612.28897](http://arxiv.org/abs/2612.28897)|null|
+|**2026-12-17**|**TRIPLET: Interactive Cross-scale Reasoning for Pathology Diagnosis**|Qiaochu Xue et.al.|[2612.28680](http://arxiv.org/abs/2612.28680)|null|
+|**2026-12-17**|**Combining Neural Networks and Physics-Based Analysis for Elemental Identification in X-Ray Fluorescence Spectra**|Thomas Ammendola et.al.|[2612.28409](http://arxiv.org/abs/2612.28409)|null|
+|**2026-12-17**|**Generate while Sensing - Intelligent Imaging with Memristive Pixel-CNN**|A. Bakambekova et.al.|[2612.28361](http://arxiv.org/abs/2612.28361)|null|
+|**2026-12-17**|**Surface Position Estimation and Three-Dimensional Shape Reconstruction from Interference Fringe Images Using Deep Learning**|Yoshiki Kuronuma et.al.|[2612.28306](http://arxiv.org/abs/2612.28306)|null|
+|**2026-12-17**|**Rollout Endpoint Supervision for Image and Video Generation with Flow Matching**|Zhihan Gao et.al.|[2612.28260](http://arxiv.org/abs/2612.28260)|null|
+|**2026-12-17**|**Semi-Supervised Multimodal Medical Classification Using Ensembles of Verifiers**|Yhonatan Kvich et.al.|[2612.28257](http://arxiv.org/abs/2612.28257)|null|
+|**2026-12-17**|**Soft ROI Refinement for Small-Structure Segmentation in Fetal Cardiac Ultrasound**|Rui Wang et.al.|[2612.27958](http://arxiv.org/abs/2612.27958)|null|
+|**2026-12-17**|**SynerFuseCT: Synergistic Fusion of Vision Foundation Model and CNN for Osteoporosis Classification in HR-pQCT**|Mohseu Rashid Subah et.al.|[2612.27853](http://arxiv.org/abs/2612.27853)|null|
+|**2026-12-17**|**Can Video Generators Simulate Strategic Behavior?**|Han Yi et.al.|[2612.27842](http://arxiv.org/abs/2612.27842)|null|
+|**2026-12-17**|**Human-LLM Co-Optimization of Graph-Structured Prompts for Generative Design**|Jingjing Qiu et.al.|[2612.27835](http://arxiv.org/abs/2612.27835)|null|
+|**2026-12-17**|**Beyond Visual Denoising:A Physiology-Grounded Benchmark for Low-Count Dynamic SPECT**|Yifei Zhang et.al.|[2612.27796](http://arxiv.org/abs/2612.27796)|null|
+|**2026-12-17**|**Don't Judge an Answer by Its Phrasing: Atomic Supervision Makes a 0.8B Multimodal Judge General-Purpose**|Shanmukha Vellamcheti et.al.|[2612.27728](http://arxiv.org/abs/2612.27728)|null|
+|**2026-12-17**|**Structured Brain-to-Image Decoding via Manifold Alignment**|Zhiqi Lin et.al.|[2612.27718](http://arxiv.org/abs/2612.27718)|null|
+|**2026-12-17**|**AbdoNet: Integrating 3D Organ Segmentation and 2.5D CNN-RNN Modeling for CT-Based Abdominal Trauma Detection**|Minghao Dai et.al.|[2612.27672](http://arxiv.org/abs/2612.27672)|null|
+|**2026-12-16**|**ECHO: Preserving, Unifying, and Exploring Humanity's Online History**|Braden Switzer et.al.|[2612.27607](http://arxiv.org/abs/2612.27607)|null|
+|**2026-12-16**|**Automated Nucleus-Level Quality Control of Cellpose Segmentations in H&E Oral Cancer Tissue**|Kyle Song et.al.|[2612.27563](http://arxiv.org/abs/2612.27563)|null|
+|**2026-12-16**|**Noise Effects on CNN, Transformer, and MambaOut Architectures in Brain MRI Classification**|Mohammad Hosseini et.al.|[2612.27562](http://arxiv.org/abs/2612.27562)|null|
+|**2026-12-16**|**Spatially Varying Subspace Reconstruction for bSSFP MR Fingerprinting at 0.55 T**|Mengze Gao† et.al.|[2612.27480](http://arxiv.org/abs/2612.27480)|null|
 |**2026-12-16**|**Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis**|Shilong Zhang et.al.|[2612.27231](http://arxiv.org/abs/2612.27231)|null|
 |**2026-12-16**|**Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation**|Chao Liu et.al.|[2612.27215](http://arxiv.org/abs/2612.27215)|null|
 |**2026-12-16**|**Fast 4D Image Registration with Time-Conditioned Implicit Neural Representations**|Davis Marc Vigneault et.al.|[2612.27099](http://arxiv.org/abs/2612.27099)|null|
