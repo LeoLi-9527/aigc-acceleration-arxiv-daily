@@ -8,7 +8,7 @@ layout: default
 [![Issues][issues-shield]][issues-url]
 
 # AIGC Acceleration for Video Generation
-### Automatically Updated on 2026.12.20
+### Automatically Updated on 2026.12.21
 Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, `Video Editing`, `Diffusion Models`, `Real-time Generation`, `Video Diffusion`, `Video Synthesis`, `Latent Diffusion`, `Video Generation Acceleration`
 
 > If you have any other keywords, please feel free to let us know :) 
@@ -530,6 +530,19 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-18**|**jina-embeddings-v5.1-omni: Improving Embeddings Across Tasks and Modalities**|Florian Hönicke et.al.|[2612.31221](http://arxiv.org/abs/2612.31221)|null|
+|**2026-12-18**|**Streak2Inverse: Measurement-Consistent Zero-Shot Denoising for Dark-Field Computed Tomography**|Ahmed Kallala et.al.|[2612.31054](http://arxiv.org/abs/2612.31054)|null|
+|**2026-12-18**|**Multiscale Method for Subsampled Random Phase Retrieval**|Vincent Guillemet et.al.|[2612.30894](http://arxiv.org/abs/2612.30894)|null|
+|**2026-12-18**|**Palette Augmentation: When Texture Matters for Domain Generalization in Medical Image Segmentation**|Paul Hoareau et.al.|[2612.30473](http://arxiv.org/abs/2612.30473)|null|
+|**2026-12-18**|**Reveris: Adaptive Reference Conditioning for Few-Step Visual Effect Transfer**|Jiayang Xu et.al.|[2612.30295](http://arxiv.org/abs/2612.30295)|null|
+|**2026-12-18**|**Fidelity Where You Look, Realism Everywhere: Attention-Guided Additive Fidelity Allocation for Generative Image Compression**|Jooyoung Lee et.al.|[2612.30178](http://arxiv.org/abs/2612.30178)|null|
+|**2026-12-18**|**Preserving Identity: A Near-Free Lunch in Ultra-Low-Rate Face Compression**|Jooyoung Lee et.al.|[2612.30169](http://arxiv.org/abs/2612.30169)|null|
+|**2026-12-18**|**PhysEvent: Learning Physical Dynamics from Privileged Event Observations**|Shuo Zhang et.al.|[2612.30109](http://arxiv.org/abs/2612.30109)|null|
+|**2026-12-18**|**An Open Event-Frame Dataset for Free-Space and Underwater Optical Communications**|Da Huang et.al.|[2612.30090](http://arxiv.org/abs/2612.30090)|null|
+|**2026-12-18**|**pvDiT: A Plasma-Guided Vertex-Level Diffusion Transformer for Longitudinal Tau PET Synthesis**|Teng Zhang et.al.|[2612.30026](http://arxiv.org/abs/2612.30026)|null|
+|**2026-12-18**|**Multiple-Hypothesis Tracking for Three-Dimensional Ultrasound Localization Microscopy at Reduced Volume Rates**|Wenxuan Wang et.al.|[2612.29993](http://arxiv.org/abs/2612.29993)|null|
+|**2026-12-18**|**Evaluating Situated Affordances in Egocentric Video**|Jia Li et.al.|[2612.29982](http://arxiv.org/abs/2612.29982)|null|
+|**2026-12-18**|**C4RT: Complete 4D Reconstruction and Tracking, No Surface Left Behind**|Tuan Duc Ngo et.al.|[2612.29812](http://arxiv.org/abs/2612.29812)|null|
 |**2026-12-17**|**A Fisher Information Bound for Retrospective Motion Correction and Reconstruction in MRI**|Alexandra G. Roberts et.al.|[2612.29145](http://arxiv.org/abs/2612.29145)|null|
 |**2026-12-17**|**UX-JEPA: Dense Features and World Modeling for Variable-Rate User Web Sessions**|Nicholas Waltz et.al.|[2612.28897](http://arxiv.org/abs/2612.28897)|null|
 |**2026-12-17**|**TRIPLET: Interactive Cross-scale Reasoning for Pathology Diagnosis**|Qiaochu Xue et.al.|[2612.28680](http://arxiv.org/abs/2612.28680)|null|
