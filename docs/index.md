@@ -8,7 +8,7 @@ layout: default
 [![Issues][issues-shield]][issues-url]
 
 # AIGC Acceleration for Video Generation
-### Automatically Updated on 2026.12.22
+### Automatically Updated on 2026.12.23
 Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, `Video Editing`, `Diffusion Models`, `Real-time Generation`, `Video Diffusion`, `Video Synthesis`, `Latent Diffusion`, `Video Generation Acceleration`
 
 > If you have any other keywords, please feel free to let us know :) 
@@ -21,6 +21,10 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-22**|**VOVR: Effective Vision-Only Video Restoration**|Yujing Sun et.al.|[2612.37737](http://arxiv.org/abs/2612.37737)|null|
+|**2026-12-22**|**World Before Pixels: Agentic Physical Simulation for Text-to-Video Synthesis**|Ziyi Liu et.al.|[2612.37228](http://arxiv.org/abs/2612.37228)|null|
+|**2026-12-22**|**ProMoA-VPO: Progressive Multi-Objective Alignment for Video Prompt Optimization**|Ji-Hye Oh et.al.|[2612.37096](http://arxiv.org/abs/2612.37096)|null|
+|**2026-12-22**|**Dual-PAG: Bidirectional Perturbed-Attention Guidance for Residue-Free Video Editing**|Jeongseon Oh et.al.|[2612.36471](http://arxiv.org/abs/2612.36471)|null|
 |**2026-12-21**|**States Before Pixels: Large-scale Text-to-Video Generation in Representation Space**|Tianxing Wu et.al.|[2612.35523](http://arxiv.org/abs/2612.35523)|null|
 |**2026-12-21**|**Sparse Hotspot Readouts for Early Seed Triage in Text-to-Video Diffusion**|Nannan Shi et.al.|[2612.34419](http://arxiv.org/abs/2612.34419)|null|
 |**2026-12-21**|**Agentic MLLM-Centric Video Generation Operating System (Agentic Video OS): Unified Cognitive Orchestration, Composite Hidden State Trajectories, and Decoupled Projection Rendering**|Qianli Chen et.al.|[2612.33823](http://arxiv.org/abs/2612.33823)|null|
@@ -537,6 +541,15 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-22**|**Self-gated free-running 3-D zero-echo-time cardiac MRI in mice**|Antti Aarnio et.al.|[2612.37702](http://arxiv.org/abs/2612.37702)|null|
+|**2026-12-22**|**LoGiC: Long-Range Gradient Context for Low-Complexity Overfitted Image Compression**|Martin Benjak et.al.|[2612.37518](http://arxiv.org/abs/2612.37518)|null|
+|**2026-12-22**|**vFedBench: An Auditable Manipulation-Resistant Leaderboard for Image-to-Video Models**|Shashank Agnihotri et.al.|[2612.37224](http://arxiv.org/abs/2612.37224)|null|
+|**2026-12-22**|**Simulating Ultrasound Brain Sensing Through the Human Skull: An Open-Source Framework for Wearable BCI Design**|Adam Cohen Hillel et.al.|[2612.37103](http://arxiv.org/abs/2612.37103)|null|
+|**2026-12-22**|**X-Ray Holotomography with Probe Estimation using Implicit Neural Representations**|Sebastian Eberle et.al.|[2612.37088](http://arxiv.org/abs/2612.37088)|null|
+|**2026-12-22**|**FAQC-DETR:Foreground Prior-Guided Asymmetric Query Competition for Maritime Small Object Detection**|Chenfei Hou et.al.|[2612.36696](http://arxiv.org/abs/2612.36696)|null|
+|**2026-12-22**|**Swivel: Learning Rotation-Aware Video Motion Control from Real-World Videos**|Ziyu Chen et.al.|[2612.36404](http://arxiv.org/abs/2612.36404)|null|
+|**2026-12-22**|**G-ECVQ: Generative Entropy-Constrained Vector Quantization for Ultra-Low-Rate Image Compression**|Sanxin Jiang et.al.|[2612.36247](http://arxiv.org/abs/2612.36247)|null|
+|**2026-12-21**|**Open-wave: open-source wave-CAIPI for highly accelerated multicontrast neuroimaging**|Yiyun Dong et.al.|[2612.35563](http://arxiv.org/abs/2612.35563)|null|
 |**2026-12-21**|**Learning Hierarchical Matrix Operators for Spatially-Varying Deconvolution**|Nebiyou Yismaw et.al.|[2612.35469](http://arxiv.org/abs/2612.35469)|null|
 |**2026-12-21**|**RoaDSaVe: A Robust Lane Detection Method Based on Validity Borrowing From Reliable Lines**|Hossein Maghsoumi et.al.|[2612.35290](http://arxiv.org/abs/2612.35290)|null|
 |**2026-12-21**|**View4D: Synchronized Multi-View Video Generation in the Open World**|Yunzhi Yan et.al.|[2612.35197](http://arxiv.org/abs/2612.35197)|null|
@@ -2826,6 +2839,7 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-22**|**Stable path convergence under identical diffusion noise**|Werner Krauth et.al.|[2612.36970](http://arxiv.org/abs/2612.36970)|null|
 |**2026-12-19**|**Does One Model Rule Them All? Energy vs. Quality in Image Generation Models**|Md. Masud Mazumder et.al.|[2612.31924](http://arxiv.org/abs/2612.31924)|null|
 |**2026-12-16**|**Draft the Gap: Faster Diffusion Sampling by Predicting the Response to Noise**|Bowen Xiong et.al.|[2612.26392](http://arxiv.org/abs/2612.26392)|null|
 |**2026-12-15**|**IG-FM: Imputation-Guided Flow Matching for Multivariate Time-Series Generation**|Ling Cheng et.al.|[2612.23917](http://arxiv.org/abs/2612.23917)|null|
