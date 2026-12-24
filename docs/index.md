@@ -8,7 +8,7 @@ layout: default
 [![Issues][issues-shield]][issues-url]
 
 # AIGC Acceleration for Video Generation
-### Automatically Updated on 2026.12.23
+### Automatically Updated on 2026.12.24
 Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, `Video Editing`, `Diffusion Models`, `Real-time Generation`, `Video Diffusion`, `Video Synthesis`, `Latent Diffusion`, `Video Generation Acceleration`
 
 > If you have any other keywords, please feel free to let us know :) 
@@ -21,6 +21,8 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-23**|**Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate**|Guanxu Chen et.al.|[2612.39353](http://arxiv.org/abs/2612.39353)|null|
+|**2026-12-23**|**PhyMem: Retrieved Predictive Memories for Physically Plausible Video Generation**|Tianyi Li et.al.|[2612.38532](http://arxiv.org/abs/2612.38532)|null|
 |**2026-12-22**|**VOVR: Effective Vision-Only Video Restoration**|Yujing Sun et.al.|[2612.37737](http://arxiv.org/abs/2612.37737)|null|
 |**2026-12-22**|**World Before Pixels: Agentic Physical Simulation for Text-to-Video Synthesis**|Ziyi Liu et.al.|[2612.37228](http://arxiv.org/abs/2612.37228)|null|
 |**2026-12-22**|**ProMoA-VPO: Progressive Multi-Objective Alignment for Video Prompt Optimization**|Ji-Hye Oh et.al.|[2612.37096](http://arxiv.org/abs/2612.37096)|null|
@@ -541,6 +543,13 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-23**|**When Image-Optimal Measurements Discard Physics: Separation and Optimal Coded Exposures**|João F. C. Mota et.al.|[2612.39460](http://arxiv.org/abs/2612.39460)|null|
+|**2026-12-23**|**Motion-Equivariant Pseudo-Video Augmentation: Video-Style Generalization from a Single Static Polyp Dataset**|Zhuoyu Wu et.al.|[2612.39286](http://arxiv.org/abs/2612.39286)|null|
+|**2026-12-23**|**VICTRE-Paired: a multi-dose breast tomosynthesis dataset for low-dose reconstruction, denoising and lesion detection**|Yusuf Talha Başak et.al.|[2612.39259](http://arxiv.org/abs/2612.39259)|null|
+|**2026-12-23**|**See2Work: Benchmarking Working Agents in Realistic Visual Workspaces**|Zhen Fang et.al.|[2612.39200](http://arxiv.org/abs/2612.39200)|null|
+|**2026-12-23**|**Imagining: Text-Only Training for Streaming Omni-Modal Interaction**|Haolin He et.al.|[2612.38500](http://arxiv.org/abs/2612.38500)|null|
+|**2026-12-23**|**4D-CTBakeGS: Baking Photorealistic 4D CT into Eulerian Gaussian Splats**|Haruki Fukuda et.al.|[2612.38326](http://arxiv.org/abs/2612.38326)|null|
+|**2026-12-23**|**Anchor Frame Bridging for Coherent First-Last Frame Video Generation**|Xuehan Hou et.al.|[2612.38254](http://arxiv.org/abs/2612.38254)|null|
 |**2026-12-22**|**Self-gated free-running 3-D zero-echo-time cardiac MRI in mice**|Antti Aarnio et.al.|[2612.37702](http://arxiv.org/abs/2612.37702)|null|
 |**2026-12-22**|**LoGiC: Long-Range Gradient Context for Low-Complexity Overfitted Image Compression**|Martin Benjak et.al.|[2612.37518](http://arxiv.org/abs/2612.37518)|null|
 |**2026-12-22**|**vFedBench: An Auditable Manipulation-Resistant Leaderboard for Image-to-Video Models**|Shashank Agnihotri et.al.|[2612.37224](http://arxiv.org/abs/2612.37224)|null|
@@ -2839,6 +2848,7 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-23**|**DDPM Inpainting and Segmentation Filtering for 18F-FDG PET/CT Imaging**|Arnaud Bougaham et.al.|[2612.38550](http://arxiv.org/abs/2612.38550)|null|
 |**2026-12-22**|**Stable path convergence under identical diffusion noise**|Werner Krauth et.al.|[2612.36970](http://arxiv.org/abs/2612.36970)|null|
 |**2026-12-19**|**Does One Model Rule Them All? Energy vs. Quality in Image Generation Models**|Md. Masud Mazumder et.al.|[2612.31924](http://arxiv.org/abs/2612.31924)|null|
 |**2026-12-16**|**Draft the Gap: Faster Diffusion Sampling by Predicting the Response to Noise**|Bowen Xiong et.al.|[2612.26392](http://arxiv.org/abs/2612.26392)|null|
