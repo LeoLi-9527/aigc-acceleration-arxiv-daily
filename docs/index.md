@@ -8,7 +8,7 @@ layout: default
 [![Issues][issues-shield]][issues-url]
 
 # AIGC Acceleration for Video Generation
-### Automatically Updated on 2026.12.24
+### Automatically Updated on 2026.12.25
 Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, `Video Editing`, `Diffusion Models`, `Real-time Generation`, `Video Diffusion`, `Video Synthesis`, `Latent Diffusion`, `Video Generation Acceleration`
 
 > If you have any other keywords, please feel free to let us know :) 
@@ -21,6 +21,10 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-24**|**Motion World Models for Robot Control**|Xiang Li et.al.|[2612.41448](http://arxiv.org/abs/2612.41448)|null|
+|**2026-12-24**|**Strongly Language-Centric Causal World Models**|Shengqu Cai et.al.|[2612.41447](http://arxiv.org/abs/2612.41447)|null|
+|**2026-12-24**|**VideoGEAR: Do Video Generation and Editing Models Obey the Algebra of Their Instructions?**|Tafheem Ul Islam Malik et.al.|[2612.41416](http://arxiv.org/abs/2612.41416)|null|
+|**2026-12-24**|**Plan Where You Can Predict: Continuous Visual Semantics for Video Generation**|Ye Tian et.al.|[2612.41068](http://arxiv.org/abs/2612.41068)|null|
 |**2026-12-23**|**Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate**|Guanxu Chen et.al.|[2612.39353](http://arxiv.org/abs/2612.39353)|null|
 |**2026-12-23**|**PhyMem: Retrieved Predictive Memories for Physically Plausible Video Generation**|Tianyi Li et.al.|[2612.38532](http://arxiv.org/abs/2612.38532)|null|
 |**2026-12-22**|**VOVR: Effective Vision-Only Video Restoration**|Yujing Sun et.al.|[2612.37737](http://arxiv.org/abs/2612.37737)|null|
@@ -543,6 +547,21 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-24**|**Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions**|Shengqiong Wu et.al.|[2612.41457](http://arxiv.org/abs/2612.41457)|null|
+|**2026-12-24**|**Acquisition-Physics-Defined Joint-Embedding Multi-View Learning for 3D Computed Tomography**|Fabian Drexel et.al.|[2612.41174](http://arxiv.org/abs/2612.41174)|null|
+|**2026-12-24**|**OneCritic: Unified Video Generation Evaluation via Self-Evolving Harnesses and Verifiable RL**|Hongyi Fu et.al.|[2612.40984](http://arxiv.org/abs/2612.40984)|null|
+|**2026-12-24**|**MoRA-World: A World Robots Can Practice In**|Ye Fang et.al.|[2612.40964](http://arxiv.org/abs/2612.40964)|null|
+|**2026-12-24**|**UniLatent: Scalable Latent Alignment Across Heterogeneous Image and Video VAEs**|Zihao He et.al.|[2612.40750](http://arxiv.org/abs/2612.40750)|null|
+|**2026-12-24**|**Repeat-pass interferometry for geosynchronous SAR: InSAR capability assessment of the LuTan-4 mission**|Ke Wang et.al.|[2612.40593](http://arxiv.org/abs/2612.40593)|null|
+|**2026-12-24**|**An Onboard Earth-Observation Processing Chain on a Dual-DPU CubeSat Module**|Trong-An Bui et.al.|[2612.40572](http://arxiv.org/abs/2612.40572)|null|
+|**2026-12-24**|**NeuRadon: A Three-Stage Neural Operator for Multi-Geometry Sparse-View CT Reconstruction**|Hao Wang et.al.|[2612.40511](http://arxiv.org/abs/2612.40511)|null|
+|**2026-12-24**|**Geometry-Consistent Multimodal Abdominal Image Registration with Structural-Prior-Guided Pre-alignment**|Quanhai Bai et.al.|[2612.40438](http://arxiv.org/abs/2612.40438)|null|
+|**2026-12-24**|**Stochastic variance reduction methods for bilevel learning in inverse problems**|Andrea Ebener et.al.|[2612.40397](http://arxiv.org/abs/2612.40397)|null|
+|**2026-12-24**|**Digital Watermarking vs. Image Fingerprinting for Game-Asset Identification: Exact-Version and Family Retrieval**|Aditya Teja Bhimavarapu et.al.|[2612.40312](http://arxiv.org/abs/2612.40312)|null|
+|**2026-12-24**|**Fast Wavefront Sensing using Digital Holography**|Sherman J. Kisner et.al.|[2612.40190](http://arxiv.org/abs/2612.40190)|null|
+|**2026-12-23**|**Greedy Learning to Optimize for PET Reconstruction**|Patrick Fahy et.al.|[2612.40072](http://arxiv.org/abs/2612.40072)|null|
+|**2026-12-23**|**UniME-V2: Unlocking the Potential of Two-Stage Heterogeneous Learning for Brain Tumor Segmentation with Missing Modalities**|Peibo Song et.al.|[2612.40064](http://arxiv.org/abs/2612.40064)|null|
+|**2026-12-23**|**Equilibrium Adaptation of Foundation Models for MRI Reconstruction**|Valiyeh A. Nezhad et.al.|[2612.39993](http://arxiv.org/abs/2612.39993)|null|
 |**2026-12-23**|**When Image-Optimal Measurements Discard Physics: Separation and Optimal Coded Exposures**|João F. C. Mota et.al.|[2612.39460](http://arxiv.org/abs/2612.39460)|null|
 |**2026-12-23**|**Motion-Equivariant Pseudo-Video Augmentation: Video-Style Generalization from a Single Static Polyp Dataset**|Zhuoyu Wu et.al.|[2612.39286](http://arxiv.org/abs/2612.39286)|null|
 |**2026-12-23**|**VICTRE-Paired: a multi-dose breast tomosynthesis dataset for low-dose reconstruction, denoising and lesion detection**|Yusuf Talha Başak et.al.|[2612.39259](http://arxiv.org/abs/2612.39259)|null|
@@ -2848,6 +2867,7 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-23**|**An Agentic Framework with Band-Targeted Conditional Diffusion Augmentation for Predicting Episodic Peak Aquifer Recharge Events Critical for Groundwater Sustainability**|Pramod Lekhak et.al.|[2612.40568](http://arxiv.org/abs/2612.40568)|null|
 |**2026-12-23**|**DDPM Inpainting and Segmentation Filtering for 18F-FDG PET/CT Imaging**|Arnaud Bougaham et.al.|[2612.38550](http://arxiv.org/abs/2612.38550)|null|
 |**2026-12-22**|**Stable path convergence under identical diffusion noise**|Werner Krauth et.al.|[2612.36970](http://arxiv.org/abs/2612.36970)|null|
 |**2026-12-19**|**Does One Model Rule Them All? Energy vs. Quality in Image Generation Models**|Md. Masud Mazumder et.al.|[2612.31924](http://arxiv.org/abs/2612.31924)|null|
