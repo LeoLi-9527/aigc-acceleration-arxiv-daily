@@ -4,7 +4,7 @@
 [![Issues][issues-shield]][issues-url]
 
 # AIGC Acceleration for Video Generation
-> Updated on 2026.12.27
+> Updated on 2026.12.28
 Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, `Video Editing`, `Diffusion Models`, `Real-time Generation`, `Video Diffusion`, `Video Synthesis`, `Latent Diffusion`, `Video Generation Acceleration`
 
 > If you have any other keywords, please feel free to let us know :) 
@@ -549,7 +549,7 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 - 2026-03-19, **3DreamBooth: High-Fidelity 3D Subject-Driven Video Generation Model**, Hyun-kyu Ko et.al., Paper: [http://arxiv.org/abs/2603.18524](http://arxiv.org/abs/2603.18524)
 - 2026-12-03, **3AGameFactory-VFX: Recovering Executable Effect Trees from Text and Video**, Dongge Yu et.al., Paper: [http://arxiv.org/abs/2612.03822](http://arxiv.org/abs/2612.03822)
 
-<p align=right>(<a href=#updated-on-20261227>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261228>back to top</a>)</p>
 
 ## Image-to-Video
 
@@ -1644,6 +1644,7 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 - 2026-10-08, **Localization of Candidate Kikuchi Regions in RHEED Images: Visibility and Annotation Boundaries**, Lumou Weng et.al., Paper: [http://arxiv.org/abs/2610.11232](http://arxiv.org/abs/2610.11232)
 - 2026-10-19, **Localization Gains from Explanation Regularization Should Not Be Interpreted as Faithfulness Gains.**, Amrin Akter et.al., Paper: [http://arxiv.org/abs/2610.26292](http://arxiv.org/abs/2610.26292)
 - 2026-05-20, **Local-sensitive connectivity filter (ls-cf): A post-processing unsupervised improvement of the frangi, hessian and vesselness filters for multimodal vessel segmentation**, Erick O Rodrigues et.al., Paper: [http://arxiv.org/abs/2605.21251](http://arxiv.org/abs/2605.21251)
+- 2026-12-23, **Local Equilibrium Adaptation of Foundation Models for MRI Reconstruction**, Valiyeh A. Nezhad et.al., Paper: [http://arxiv.org/abs/2612.39993](http://arxiv.org/abs/2612.39993)
 - 2026-08-04, **LoRetta: A Foundation Model and Extensive Dataset for Global-Scale Remote Sensing Dense Image Matching**, Siwei Yu et.al., Paper: [http://arxiv.org/abs/2608.04106](http://arxiv.org/abs/2608.04106)
 - 2026-12-22, **LoGiC: Long-Range Gradient Context for Low-Complexity Overfitted Image Compression**, Martin Benjak et.al., Paper: [http://arxiv.org/abs/2612.37518](http://arxiv.org/abs/2612.37518)
 - 2026-09-02, **LoFi RADIO: A Distilled In-Domain Backbone Applied for Artifact-Severity Grading of Ultra-Low-Field Neonatal Brain MR**, Jonathan B. Martin et.al., Paper: [http://arxiv.org/abs/2609.02676](http://arxiv.org/abs/2609.02676)
@@ -2153,7 +2154,6 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 - 2026-05-09, **Establishing Robust Retinal Eye Tracking: A Weakly Supervised Algorithmic Framework**, Bo Wen et.al., Paper: [http://arxiv.org/abs/2605.09181](http://arxiv.org/abs/2605.09181)
 - 2026-06-04, **ErA: Error-Aware Deep Unrolling Network for Single Image Defocus Deblurring**, Tu Vo et.al., Paper: [http://arxiv.org/abs/2606.06540](http://arxiv.org/abs/2606.06540)
 - 2026-10-21, **Equivariant Experience Replay for Continual Learning in Imaging Inverse Problems**, Guixian Xu et.al., Paper: [http://arxiv.org/abs/2610.30460](http://arxiv.org/abs/2610.30460)
-- 2026-12-23, **Equilibrium Adaptation of Foundation Models for MRI Reconstruction**, Valiyeh A. Nezhad et.al., Paper: [http://arxiv.org/abs/2612.39993](http://arxiv.org/abs/2612.39993)
 - 2026-11-15, **Equal Dose, Different Coverage:Tracing Rate and Duration in Image Editing**, Yi Liu et.al., Paper: [http://arxiv.org/abs/2611.19955](http://arxiv.org/abs/2611.19955)
 - 2026-08-29, **EpaCache: Error-Propagation-Aware Caching for Accelerating Diffusion-Based Visual Generation**, Yuhan Liu et.al., Paper: [http://arxiv.org/abs/2608.29264](http://arxiv.org/abs/2608.29264)
 - 2026-06-26, **Envisage: Diffusion-Based Rhinoplasty Goal Visualization with Mask-Decomposed Evaluation**, Mudit Agarwal et.al., Paper: [http://arxiv.org/abs/2606.28628](http://arxiv.org/abs/2606.28628)
@@ -2832,7 +2832,7 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 - 2026-05-17, **$\textit{Don't Guess, Just Ask}$ : Resolving Ambiguity in Referring Segmentation via Multi-turn Clarification**, Yuting Yang et.al., Paper: [http://arxiv.org/abs/2605.17531](http://arxiv.org/abs/2605.17531)
 - 2026-12-07, **$T_2$ -Sensitive Multispectral Magnetic Resonance Thermometry Near a Titanium Implant with Sub-Minute View-Sharing Acquisition: A Phantom Feasibility Study**, Shiao Li et.al., Paper: [http://arxiv.org/abs/2612.10257](http://arxiv.org/abs/2612.10257)
 
-<p align=right>(<a href=#updated-on-20261227>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261228>back to top</a>)</p>
 
 ## Video Editing
 
@@ -2869,7 +2869,7 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 - 2026-03-25, **Accelerating Diffusion-based Video Editing via Heterogeneous Caching: Beyond Full Computing at Sampled Denoising Timestep**, Tianyi Liu et.al., Paper: [http://arxiv.org/abs/2603.24260](http://arxiv.org/abs/2603.24260)
 - 2026-03-25, **AVControl: Efficient Framework for Training Audio-Visual Controls**, Matan Ben-Yosef et.al., Paper: [http://arxiv.org/abs/2603.24793](http://arxiv.org/abs/2603.24793)
 
-<p align=right>(<a href=#updated-on-20261227>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261228>back to top</a>)</p>
 
 ## Diffusion Models
 
@@ -3254,7 +3254,7 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 - 2026-03-30, **$R_{dm}$ : Re-conceptualizing Distribution Matching as a Reward for Diffusion Distillation**, Linqian Fan et.al., Paper: [http://arxiv.org/abs/2603.28460](http://arxiv.org/abs/2603.28460)
 - 2026-03-17, **$D^3$-RSMDE: 40$\times$ Faster and High-Fidelity Remote Sensing Monocular Depth Estimation**, Ruizhi Wang et.al., Paper: [http://arxiv.org/abs/2603.16362](http://arxiv.org/abs/2603.16362)
 
-<p align=right>(<a href=#updated-on-20261227>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261228>back to top</a>)</p>
 
 ## Real-time Generation
 
@@ -3292,7 +3292,7 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 - 2026-03-23, **Adaptive Video Distillation: Mitigating Oversaturation and Temporal Collapse in Few-Step Generation**, Yuyang You et.al., Paper: [http://arxiv.org/abs/2603.21864](http://arxiv.org/abs/2603.21864)
 - 2026-03-31, **$R_\text{dm}$ : Re-conceptualizing Distribution Matching as a Reward for Diffusion Distillation**, Linqian Fan et.al., Paper: [http://arxiv.org/abs/2603.28460](http://arxiv.org/abs/2603.28460)
 
-<p align=right>(<a href=#updated-on-20261227>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261228>back to top</a>)</p>
 
 ## DiT Acceleration
 
@@ -3312,7 +3312,7 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 - 2025-05-16, **Attend to Not Attended: Structure-then-Detail Token Merging for Post-training DiT Acceleration**, Haipeng Fang et.al., Paper: [http://arxiv.org/abs/2505.11707](http://arxiv.org/abs/2505.11707)
 - 2026-03-13, **AccelAes: Accelerating Diffusion Transformers for Training-Free Aesthetic-Enhanced Image Generation**, Xuanhua Yin et.al., Paper: [http://arxiv.org/abs/2603.12575](http://arxiv.org/abs/2603.12575)
 
-<p align=right>(<a href=#updated-on-20261227>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261228>back to top</a>)</p>
 
 Notes: 
 

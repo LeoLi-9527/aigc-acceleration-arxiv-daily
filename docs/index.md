@@ -8,7 +8,7 @@ layout: default
 [![Issues][issues-shield]][issues-url]
 
 # AIGC Acceleration for Video Generation
-### Automatically Updated on 2026.12.27
+### Automatically Updated on 2026.12.28
 Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, `Video Editing`, `Diffusion Models`, `Real-time Generation`, `Video Diffusion`, `Video Synthesis`, `Latent Diffusion`, `Video Generation Acceleration`
 
 > If you have any other keywords, please feel free to let us know :) 
@@ -561,7 +561,7 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 |**2026-12-24**|**Fast Wavefront Sensing using Digital Holography**|Sherman J. Kisner et.al.|[2612.40190](http://arxiv.org/abs/2612.40190)|null|
 |**2026-12-23**|**Greedy Learning to Optimize for PET Reconstruction**|Patrick Fahy et.al.|[2612.40072](http://arxiv.org/abs/2612.40072)|null|
 |**2026-12-23**|**UniME-V2: Unlocking the Potential of Two-Stage Heterogeneous Learning for Brain Tumor Segmentation with Missing Modalities**|Peibo Song et.al.|[2612.40064](http://arxiv.org/abs/2612.40064)|null|
-|**2026-12-23**|**Equilibrium Adaptation of Foundation Models for MRI Reconstruction**|Valiyeh A. Nezhad et.al.|[2612.39993](http://arxiv.org/abs/2612.39993)|null|
+|**2026-12-23**|**Local Equilibrium Adaptation of Foundation Models for MRI Reconstruction**|Valiyeh A. Nezhad et.al.|[2612.39993](http://arxiv.org/abs/2612.39993)|null|
 |**2026-12-23**|**When Image-Optimal Measurements Discard Physics: Separation and Optimal Coded Exposures**|João F. C. Mota et.al.|[2612.39460](http://arxiv.org/abs/2612.39460)|null|
 |**2026-12-23**|**Motion-Equivariant Pseudo-Video Augmentation: Video-Style Generalization from a Single Static Polyp Dataset**|Zhuoyu Wu et.al.|[2612.39286](http://arxiv.org/abs/2612.39286)|null|
 |**2026-12-23**|**VICTRE-Paired: a multi-dose breast tomosynthesis dataset for low-dose reconstruction, denoising and lesion detection**|Yusuf Talha Başak et.al.|[2612.39259](http://arxiv.org/abs/2612.39259)|null|
