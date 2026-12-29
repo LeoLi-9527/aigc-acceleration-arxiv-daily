@@ -8,7 +8,7 @@ layout: default
 [![Issues][issues-shield]][issues-url]
 
 # AIGC Acceleration for Video Generation
-### Automatically Updated on 2026.12.28
+### Automatically Updated on 2026.12.29
 Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, `Video Editing`, `Diffusion Models`, `Real-time Generation`, `Video Diffusion`, `Video Synthesis`, `Latent Diffusion`, `Video Generation Acceleration`
 
 > If you have any other keywords, please feel free to let us know :) 
@@ -21,6 +21,11 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-28**|**Beyond Simplified Scenarios: Diagnosing Commonsense Violations in Production-Oriented Video Generation**|Shubo Lin et.al.|[2612.44258](http://arxiv.org/abs/2612.44258)|null|
+|**2026-12-27**|**ReCollage: Self-Supervised Token Collages as Memory for Controllable Video Generation**|Wenqi Ouyang et.al.|[2612.43692](http://arxiv.org/abs/2612.43692)|null|
+|**2026-12-26**|**AdMuse Playable: An Agent for Automated Interactive Ad Production**|Tianyu Chang et.al.|[2612.42888](http://arxiv.org/abs/2612.42888)|null|
+|**2026-12-26**|**When Can You Read Me? Predicting Self-Reported Personality from Multimodal Cues Across Elicitation Tasks**|Jia Li et.al.|[2612.42808](http://arxiv.org/abs/2612.42808)|null|
+|**2026-12-24**|**HyperCLOVA X Omni: Orchestrating Helpful and Reliable Agents for Real-World Services**| NAVER CLOUD HyperCLOVA X Team et.al.|[2612.43893](http://arxiv.org/abs/2612.43893)|null|
 |**2026-12-24**|**Motion World Models for Robot Control**|Xiang Li et.al.|[2612.41448](http://arxiv.org/abs/2612.41448)|null|
 |**2026-12-24**|**Strongly Language-Centric Causal World Models**|Shengqu Cai et.al.|[2612.41447](http://arxiv.org/abs/2612.41447)|null|
 |**2026-12-24**|**VideoGEAR: Do Video Generation and Editing Models Obey the Algebra of Their Instructions?**|Tafheem Ul Islam Malik et.al.|[2612.41416](http://arxiv.org/abs/2612.41416)|null|
@@ -547,6 +552,26 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-28**|**Trainable Symmetric Stochastic Denoisers for Convergent Image Reconstruction**|Trishit Mukherjee et.al.|[2612.45010](http://arxiv.org/abs/2612.45010)|null|
+|**2026-12-28**|**DUST: A Discrete Ultrasound Tokenizer Inspired by Speckle Physics**|Tal Grutman et.al.|[2612.44874](http://arxiv.org/abs/2612.44874)|null|
+|**2026-12-28**|**SPLICE-Ptycho: Saturation-Aware Partitioned Lag-Intensity Correlation Encoding for Ptychographic Image Reconstruction**|Carson Yu Liu et.al.|[2612.44864](http://arxiv.org/abs/2612.44864)|null|
+|**2026-12-28**|**Which Layers of Multimodal LLMs Are Effective for Anomaly Detection? A Layer-wise Analysis across Images and Videos**|Satoshi Hashimoto et.al.|[2612.44741](http://arxiv.org/abs/2612.44741)|null|
+|**2026-12-28**|**NICER: Neural Image Codecs with Randomness for Perceptual Quality Adaptation**|Huu-Tai Phung et.al.|[2612.44640](http://arxiv.org/abs/2612.44640)|null|
+|**2026-12-28**|**WeTracker: Online Contrastive Feature Adaptation and Probabilistic Association for Inner River Multi-Target Marine Radar Tracking**|Yi Zhou et.al.|[2612.44608](http://arxiv.org/abs/2612.44608)|null|
+|**2026-12-28**|**Blue-Decide-2B: A Single-Pass Decision Model for Multi-Question Warehouse CCTV Monitoring**|Sahil Chachra et.al.|[2612.44581](http://arxiv.org/abs/2612.44581)|null|
+|**2026-12-28**|**Impact of zero terminal SNR and $v$ -prediction on conditional 3D diffusion models trained with limited data for dose prediction in intensity-modulated radiotherapy**|Ryohei Okita et.al.|[2612.44102](http://arxiv.org/abs/2612.44102)|null|
+|**2026-12-27**|**Material-Informed Spectral Adaptation of a Vessel Foundation Model for In Vivo Whole-Brain Cerebrovascular Segmentation in Photon-Counting Micro-CT**|Siyi Huang et.al.|[2612.43883](http://arxiv.org/abs/2612.43883)|null|
+|**2026-12-27**|**CacheAdapter: Accelerating Diffusion Transformers via Step-Level Feature Distillation**|Fengyuan Sun et.al.|[2612.43732](http://arxiv.org/abs/2612.43732)|null|
+|**2026-12-27**|**Use, Fuse, but Reduce: Low-Parametric Range-Doppler and Range-Angle Feature Fusion for mmWave Hand Gesture Recognition**|Gaurav Jaswal et.al.|[2612.43256](http://arxiv.org/abs/2612.43256)|null|
+|**2026-12-26**|**SSIM-Inspired Compander for Image Coding**|Yuriy A. Reznik et.al.|[2612.43028](http://arxiv.org/abs/2612.43028)|null|
+|**2026-12-26**|**X2V: Deformable 2D/3D Registration from Intraoperative X-ray to Volume via Motion Manifold Learning**|Siddharth Mangipudi et.al.|[2612.42824](http://arxiv.org/abs/2612.42824)|null|
+|**2026-12-26**|**STAGEs: Static-Temporal Adaptive Gaussian Estimation**|Yinglong Li et.al.|[2612.42756](http://arxiv.org/abs/2612.42756)|null|
+|**2026-12-26**|**MERIT-GS: Measured Rate Allocation over Importance Tiers for Post-Training 3D Gaussian Splatting Compression**|Mehrdad Teratani et.al.|[2612.42563](http://arxiv.org/abs/2612.42563)|null|
+|**2026-12-26**|**Natural Image and Video Foundation Models Become Strong and Scalable 3D Medical Segmenters**|Yuwen Chen et.al.|[2612.42442](http://arxiv.org/abs/2612.42442)|null|
+|**2026-12-25**|**A task-based framework for evaluating low-contrast lesion detectability in simulated wide-cone helical head CT**|Zeyu Yang et.al.|[2612.42375](http://arxiv.org/abs/2612.42375)|null|
+|**2026-12-25**|**FILVEN: Training-Free Sparse Stereo Matching and Layered Novel View Synthesis on a CPU**|Jaroslav Venjarski et.al.|[2612.42361](http://arxiv.org/abs/2612.42361)|null|
+|**2026-12-25**|**MetaCAM++ for Learned Aggregation of Class Activation Maps in Fetal Ultrasound and Natural Image Classification: Algorithm Development and Validation**|Youssef Megahed et.al.|[2612.42353](http://arxiv.org/abs/2612.42353)|null|
+|**2026-12-25**|**Estimating Human vs. AI Visual Data Consumption by Sector**|Ivan V. Bajić et.al.|[2612.41987](http://arxiv.org/abs/2612.41987)|null|
 |**2026-12-24**|**Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions**|Shengqiong Wu et.al.|[2612.41457](http://arxiv.org/abs/2612.41457)|null|
 |**2026-12-24**|**Acquisition-Physics-Defined Joint-Embedding Multi-View Learning for 3D Computed Tomography**|Fabian Drexel et.al.|[2612.41174](http://arxiv.org/abs/2612.41174)|null|
 |**2026-12-24**|**OneCritic: Unified Video Generation Evaluation via Self-Evolving Harnesses and Verifiable RL**|Hongyi Fu et.al.|[2612.40984](http://arxiv.org/abs/2612.40984)|null|
