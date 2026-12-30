@@ -8,7 +8,7 @@ layout: default
 [![Issues][issues-shield]][issues-url]
 
 # AIGC Acceleration for Video Generation
-### Automatically Updated on 2026.12.29
+### Automatically Updated on 2026.12.30
 Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, `Video Editing`, `Diffusion Models`, `Real-time Generation`, `Video Diffusion`, `Video Synthesis`, `Latent Diffusion`, `Video Generation Acceleration`
 
 > If you have any other keywords, please feel free to let us know :) 
@@ -21,11 +21,13 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-29**|**BlockFit: Fitting Block Summaries for Sparse Video Attention**|Runzhou Jiang et.al.|[2612.46412](http://arxiv.org/abs/2612.46412)|null|
+|**2026-12-29**|**DCA $^{2}$: $\underline{D}$irection-$\underline{C}$orrected $\underline{A}$daptive $\underline{Ca}$ che Reuse for Efficient Multimodal Diffusion Inference**|Morunliu Yang et.al.|[2612.46222](http://arxiv.org/abs/2612.46222)|null|
+|**2026-12-29**|**HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services**| NAVER CLOUD HyperCLOVA X Team et.al.|[2612.43893](http://arxiv.org/abs/2612.43893)|null|
 |**2026-12-28**|**Beyond Simplified Scenarios: Diagnosing Commonsense Violations in Production-Oriented Video Generation**|Shubo Lin et.al.|[2612.44258](http://arxiv.org/abs/2612.44258)|null|
 |**2026-12-27**|**ReCollage: Self-Supervised Token Collages as Memory for Controllable Video Generation**|Wenqi Ouyang et.al.|[2612.43692](http://arxiv.org/abs/2612.43692)|null|
 |**2026-12-26**|**AdMuse Playable: An Agent for Automated Interactive Ad Production**|Tianyu Chang et.al.|[2612.42888](http://arxiv.org/abs/2612.42888)|null|
 |**2026-12-26**|**When Can You Read Me? Predicting Self-Reported Personality from Multimodal Cues Across Elicitation Tasks**|Jia Li et.al.|[2612.42808](http://arxiv.org/abs/2612.42808)|null|
-|**2026-12-24**|**HyperCLOVA X Omni: Orchestrating Helpful and Reliable Agents for Real-World Services**| NAVER CLOUD HyperCLOVA X Team et.al.|[2612.43893](http://arxiv.org/abs/2612.43893)|null|
 |**2026-12-24**|**Motion World Models for Robot Control**|Xiang Li et.al.|[2612.41448](http://arxiv.org/abs/2612.41448)|null|
 |**2026-12-24**|**Strongly Language-Centric Causal World Models**|Shengqu Cai et.al.|[2612.41447](http://arxiv.org/abs/2612.41447)|null|
 |**2026-12-24**|**VideoGEAR: Do Video Generation and Editing Models Obey the Algebra of Their Instructions?**|Tafheem Ul Islam Malik et.al.|[2612.41416](http://arxiv.org/abs/2612.41416)|null|
@@ -552,6 +554,16 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-29**|**Trained Spatiotemporal Regularization for Perfusion MRI Deconvolution**|Debarghya Nandi et.al.|[2612.47095](http://arxiv.org/abs/2612.47095)|null|
+|**2026-12-29**|**Glass Inside the Patch: Explaining and Reducing False Alarms of a Diffusion-Based Artifact Detector on Prostate Biopsies**|Konstantinos Moutselos et.al.|[2612.46827](http://arxiv.org/abs/2612.46827)|null|
+|**2026-12-29**|**QUBO-Based Sparse-View Selection for Industrial CT**|Ao Wang et.al.|[2612.46698](http://arxiv.org/abs/2612.46698)|null|
+|**2026-12-29**|**DCR-360: Geometry-Aware and Transferable Correction for Compressed Omnidirectional Super-Resolution**|Jintong Hu et.al.|[2612.46459](http://arxiv.org/abs/2612.46459)|null|
+|**2026-12-29**|**PredSAC: Predictive Tree-based Spectral- and Surface-Aware Geometry and Reflectance Compression for LiDAR Point Clouds**|Chang Sun et.al.|[2612.46203](http://arxiv.org/abs/2612.46203)|null|
+|**2026-12-29**|**Adversarial-Only Super-Resolution Can Be Faithful to the Input**|Dong-Wook Kim et.al.|[2612.45904](http://arxiv.org/abs/2612.45904)|null|
+|**2026-12-29**|**X-Foam: Multi-Energy Computed Tomography with Voronoi Cells**|Janith Senanayaka et.al.|[2612.45742](http://arxiv.org/abs/2612.45742)|null|
+|**2026-12-28**|**CarbonMapper: A Domain-Adaptive Framework for Scalable Soil Carbon Monitoring and Policy Evaluation**|Swati Sharma et.al.|[2612.45658](http://arxiv.org/abs/2612.45658)|null|
+|**2026-12-28**|**Agentic Interactive Real-to-Sim for Robotic Manipulation**|Jiaxin Yang et.al.|[2612.45572](http://arxiv.org/abs/2612.45572)|null|
+|**2026-12-28**|**Cut-Free Piecewise Resampling: Object Integrity, Not Magnification, Governs Budgeted Small-Object Detection**|Vira Filatova et.al.|[2612.45407](http://arxiv.org/abs/2612.45407)|null|
 |**2026-12-28**|**Trainable Symmetric Stochastic Denoisers for Convergent Image Reconstruction**|Trishit Mukherjee et.al.|[2612.45010](http://arxiv.org/abs/2612.45010)|null|
 |**2026-12-28**|**DUST: A Discrete Ultrasound Tokenizer Inspired by Speckle Physics**|Tal Grutman et.al.|[2612.44874](http://arxiv.org/abs/2612.44874)|null|
 |**2026-12-28**|**SPLICE-Ptycho: Saturation-Aware Partitioned Lag-Intensity Correlation Encoding for Ptychographic Image Reconstruction**|Carson Yu Liu et.al.|[2612.44864](http://arxiv.org/abs/2612.44864)|null|
