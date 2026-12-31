@@ -8,7 +8,7 @@ layout: default
 [![Issues][issues-shield]][issues-url]
 
 # AIGC Acceleration for Video Generation
-### Automatically Updated on 2026.12.30
+### Automatically Updated on 2026.12.31
 Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, `Video Editing`, `Diffusion Models`, `Real-time Generation`, `Video Diffusion`, `Video Synthesis`, `Latent Diffusion`, `Video Generation Acceleration`
 
 > If you have any other keywords, please feel free to let us know :) 
@@ -21,6 +21,7 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-30**|**Fine-grained Safety-Critical Event Generation via a Vision-as-Inverse Graphics pipeline with Verifiable Feedback**|Raahim Arbaz et.al.|[2612.47764](http://arxiv.org/abs/2612.47764)|null|
 |**2026-12-29**|**BlockFit: Fitting Block Summaries for Sparse Video Attention**|Runzhou Jiang et.al.|[2612.46412](http://arxiv.org/abs/2612.46412)|null|
 |**2026-12-29**|**DCA $^{2}$: $\underline{D}$irection-$\underline{C}$orrected $\underline{A}$daptive $\underline{Ca}$ che Reuse for Efficient Multimodal Diffusion Inference**|Morunliu Yang et.al.|[2612.46222](http://arxiv.org/abs/2612.46222)|null|
 |**2026-12-29**|**HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services**| NAVER CLOUD HyperCLOVA X Team et.al.|[2612.43893](http://arxiv.org/abs/2612.43893)|null|
@@ -554,6 +555,11 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-30**|**Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks**|Jhojan Asdrubal Orozco Mompotes et.al.|[2612.49141](http://arxiv.org/abs/2612.49141)|null|
+|**2026-12-30**|**ResAR: Efficient Residual-Centric Inference for Spacetime Autoregressive Video Generation**|Minghe Li et.al.|[2612.48955](http://arxiv.org/abs/2612.48955)|null|
+|**2026-12-30**|**Unified video compression for human and machine vision**|Ruoke Yan et.al.|[2612.48144](http://arxiv.org/abs/2612.48144)|null|
+|**2026-12-30**|**Keep the Detail, Leave the Light: RGB-NIR Fusion for Depth at Night and under Overexposure**|Daerhan Jianati et.al.|[2612.48091](http://arxiv.org/abs/2612.48091)|null|
+|**2026-12-29**|**Beyond Saturated Validation: Auditing File Format Shortcuts and External Transfer Gaps in Paediatric Pneumonia Classifiers**|Muhammad Elias Muhammadi et.al.|[2612.47371](http://arxiv.org/abs/2612.47371)|null|
 |**2026-12-29**|**Trained Spatiotemporal Regularization for Perfusion MRI Deconvolution**|Debarghya Nandi et.al.|[2612.47095](http://arxiv.org/abs/2612.47095)|null|
 |**2026-12-29**|**Glass Inside the Patch: Explaining and Reducing False Alarms of a Diffusion-Based Artifact Detector on Prostate Biopsies**|Konstantinos Moutselos et.al.|[2612.46827](http://arxiv.org/abs/2612.46827)|null|
 |**2026-12-29**|**QUBO-Based Sparse-View Selection for Industrial CT**|Ao Wang et.al.|[2612.46698](http://arxiv.org/abs/2612.46698)|null|
@@ -2904,8 +2910,10 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-30**|**Micro-Dynamic Diffusion: Learning 4D Micro-Expression Dynamics via One-Step Conditional Denoising**|Jialiang Sun et.al.|[2612.48139](http://arxiv.org/abs/2612.48139)|null|
+|**2026-12-30**|**DecoDLM: Decoupled Representations and Minimax Scheduling for Continuous Diffusion Language Models**|Jiawei Jiang et.al.|[2612.47820](http://arxiv.org/abs/2612.47820)|null|
+|**2026-12-30**|**DDPM Inpainting and Segmentation Filtering for 18F-FDG PET/CT Imaging**|Arnaud Bougaham et.al.|[2612.38550](http://arxiv.org/abs/2612.38550)|null|
 |**2026-12-23**|**An Agentic Framework with Band-Targeted Conditional Diffusion Augmentation for Predicting Episodic Peak Aquifer Recharge Events Critical for Groundwater Sustainability**|Pramod Lekhak et.al.|[2612.40568](http://arxiv.org/abs/2612.40568)|null|
-|**2026-12-23**|**DDPM Inpainting and Segmentation Filtering for 18F-FDG PET/CT Imaging**|Arnaud Bougaham et.al.|[2612.38550](http://arxiv.org/abs/2612.38550)|null|
 |**2026-12-22**|**Stable path convergence under identical diffusion noise**|Werner Krauth et.al.|[2612.36970](http://arxiv.org/abs/2612.36970)|null|
 |**2026-12-19**|**Does One Model Rule Them All? Energy vs. Quality in Image Generation Models**|Md. Masud Mazumder et.al.|[2612.31924](http://arxiv.org/abs/2612.31924)|null|
 |**2026-12-16**|**Draft the Gap: Faster Diffusion Sampling by Predicting the Response to Noise**|Bowen Xiong et.al.|[2612.26392](http://arxiv.org/abs/2612.26392)|null|
