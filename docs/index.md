@@ -8,7 +8,7 @@ layout: default
 [![Issues][issues-shield]][issues-url]
 
 # AIGC Acceleration for Video Generation
-### Automatically Updated on 2026.12.31
+### Automatically Updated on 2027.01.01
 Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, `Video Editing`, `Diffusion Models`, `Real-time Generation`, `Video Diffusion`, `Video Synthesis`, `Latent Diffusion`, `Video Generation Acceleration`
 
 > If you have any other keywords, please feel free to let us know :) 
@@ -555,6 +555,17 @@ Current Search Keywords: `Video Generation`, `Text-to-Video`, `Image-to-Video`, 
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-31**|**Houston, We Have a Maybe: Reliable And Resource-Aware Uncertainty In Orbit**|Alexis Apostolakis et.al.|[2612.51007](http://arxiv.org/abs/2612.51007)|null|
+|**2026-12-31**|**COVE: Concept Vocabulary Evolution for Streaming Continual Visual Instruction Tuning**|Zixin Tong et.al.|[2612.50699](http://arxiv.org/abs/2612.50699)|null|
+|**2026-12-31**|**Many Heads, One Pass: When Are Calibrated LLM Probes Worth Their Cost?**|Vivek Singh et.al.|[2612.50433](http://arxiv.org/abs/2612.50433)|null|
+|**2026-12-31**|**Learning from Events: Class-Incremental Object Detection on NPU-Enabled Microcontrollers**|Julian Moosmann et.al.|[2612.50336](http://arxiv.org/abs/2612.50336)|null|
+|**2026-12-31**|**Learn Beyond Shortcuts, Teach With Selectivity: Multi-Omics Privileged Learning for Multitask Precision Oncology in Breast Cancer**|Yufeng Jiang et.al.|[2612.50210](http://arxiv.org/abs/2612.50210)|null|
+|**2026-12-31**|**TTT-Scene: Persistent Scene Memory for Real-Time Interactive 4D Scene Generation**|YiPeng Chen et.al.|[2612.50049](http://arxiv.org/abs/2612.50049)|null|
+|**2026-12-31**|**OccluAfford: Structure-Aware Affordance Learning for Deformable Object Manipulation under Self-Occlusion**|Wanjun Jia et.al.|[2612.50029](http://arxiv.org/abs/2612.50029)|null|
+|**2026-12-31**|**SAIS-Net: Structure-Aware Instance Segmentation Network for Robotic Embryo Biopsy**|Lin Wang et.al.|[2612.49814](http://arxiv.org/abs/2612.49814)|null|
+|**2026-12-31**|**Should I Drill or Should I Scan? Optimal Visual Search Strategies in Volumetric Medical Images**|Anqi Zhang et.al.|[2612.49638](http://arxiv.org/abs/2612.49638)|null|
+|**2026-12-30**|**Sparse-ILT Densities for Spectroscopy: Recovering Lifetime Distributions in Standard-FOV Clinical PET**|Aleix Boquet-Pujadas et.al.|[2612.49470](http://arxiv.org/abs/2612.49470)|null|
+|**2026-12-30**|**Ora: Real-Time, Long-Context Robot Intelligence**|Haoru Xue et.al.|[2612.49210](http://arxiv.org/abs/2612.49210)|null|
 |**2026-12-30**|**Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks**|Jhojan Asdrubal Orozco Mompotes et.al.|[2612.49141](http://arxiv.org/abs/2612.49141)|null|
 |**2026-12-30**|**ResAR: Efficient Residual-Centric Inference for Spacetime Autoregressive Video Generation**|Minghe Li et.al.|[2612.48955](http://arxiv.org/abs/2612.48955)|null|
 |**2026-12-30**|**Unified video compression for human and machine vision**|Ruoke Yan et.al.|[2612.48144](http://arxiv.org/abs/2612.48144)|null|
